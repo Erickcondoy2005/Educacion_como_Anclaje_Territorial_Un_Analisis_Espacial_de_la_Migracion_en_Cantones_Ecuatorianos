@@ -1,0 +1,107 @@
+MODELO ESPACIAL FINAL: Validación de Estructura Espacial
+==========================================================================================
+
+      Métrica Modelo A: OLS Puro Modelo B: OLS + Lag(Y) Modelo C: SLX
+           R²           0.329282               0.634353      0.510350
+  R² Ajustado           0.297343               0.610763      0.461385
+          AIC            -275.48                -314.13       -290.56
+          BIC            -266.66                -303.11       -275.13
+Observaciones                 67                     67            67
+   Parámetros                  4                      5             7
+
+==========================================================================================
+MODELO A (OLS PURO)
+==========================================================================================
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     TASA_MIGRACION_HOGARES   R-squared:                       0.329
+Model:                                OLS   Adj. R-squared:                  0.297
+Method:                     Least Squares   F-statistic:                     10.31
+Date:                    Sat, 10 Jan 2026   Prob (F-statistic):           1.30e-05
+Time:                            20:20:01   Log-Likelihood:                 141.74
+No. Observations:                      67   AIC:                            -275.5
+Df Residuals:                          63   BIC:                            -266.7
+Df Model:                               3                                         
+Covariance Type:                nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                 0.1947      0.053      3.690      0.000       0.089       0.300
+ANIOS_ESCOLARIDAD        -0.0210      0.004     -4.716      0.000      -0.030      -0.012
+TASA_VIOLENCIA_x1000      0.0018      0.002      0.852      0.397      -0.002       0.006
+DEFICIT_VIVIENDA_RATE     0.0058      0.053      0.111      0.912      -0.099       0.111
+==============================================================================
+Omnibus:                        6.364   Durbin-Watson:                   1.379
+Prob(Omnibus):                  0.041   Jarque-Bera (JB):                6.537
+Skew:                           0.752   Prob(JB):                       0.0381
+Kurtosis:                       2.714   Cond. No.                         192.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+==========================================================================================
+MODELO B (OLS + LAG ESPACIAL) - RECOMENDADO
+==========================================================================================
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     TASA_MIGRACION_HOGARES   R-squared:                       0.634
+Model:                                OLS   Adj. R-squared:                  0.611
+Method:                     Least Squares   F-statistic:                     26.89
+Date:                    Sat, 10 Jan 2026   Prob (F-statistic):           5.89e-13
+Time:                            20:20:01   Log-Likelihood:                 162.07
+No. Observations:                      67   AIC:                            -314.1
+Df Residuals:                          62   BIC:                            -303.1
+Df Model:                               4                                         
+Covariance Type:                nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                 0.1016      0.041      2.457      0.017       0.019       0.184
+W_MIGRACION               0.6517      0.091      7.192      0.000       0.471       0.833
+ANIOS_ESCOLARIDAD        -0.0113      0.004     -3.145      0.003      -0.018      -0.004
+TASA_VIOLENCIA_x1000      0.0016      0.002      1.018      0.313      -0.002       0.005
+DEFICIT_VIVIENDA_RATE    -0.0179      0.039     -0.457      0.649      -0.096       0.061
+==============================================================================
+Omnibus:                        6.591   Durbin-Watson:                   2.378
+Prob(Omnibus):                  0.037   Jarque-Bera (JB):                7.203
+Skew:                           0.430   Prob(JB):                       0.0273
+Kurtosis:                       4.356   Cond. No.                         349.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+==========================================================================================
+MODELO C (SLX)
+==========================================================================================
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     TASA_MIGRACION_HOGARES   R-squared:                       0.510
+Model:                                OLS   Adj. R-squared:                  0.461
+Method:                     Least Squares   F-statistic:                     10.42
+Date:                    Sat, 10 Jan 2026   Prob (F-statistic):           6.83e-08
+Time:                            20:20:01   Log-Likelihood:                 152.28
+No. Observations:                      67   AIC:                            -290.6
+Df Residuals:                          60   BIC:                            -275.1
+Df Model:                               6                                         
+Covariance Type:                nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                 0.2174      0.054      4.029      0.000       0.109       0.325
+ANIOS_ESCOLARIDAD        -0.0209      0.004     -5.136      0.000      -0.029      -0.013
+TASA_VIOLENCIA_x1000      0.0028      0.002      1.422      0.160      -0.001       0.007
+DEFICIT_VIVIENDA_RATE    -0.0102      0.047     -0.218      0.828      -0.103       0.083
+W_ESCOLARIDAD            -0.0125      0.003     -4.549      0.000      -0.018      -0.007
+W_VIOLENCIA               0.0029      0.003      0.845      0.402      -0.004       0.010
+W_DEFICIT                 0.1608      0.064      2.531      0.014       0.034       0.288
+==============================================================================
+Omnibus:                        4.114   Durbin-Watson:                   1.743
+Prob(Omnibus):                  0.128   Jarque-Bera (JB):                4.062
+Skew:                           0.573   Prob(JB):                        0.131
+Kurtosis:                       2.626   Cond. No.                         292.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

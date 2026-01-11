@@ -1,0 +1,571 @@
+================================================================================
+CHECKLIST IMPRIMIBLE: PRÓXIMOS PASOS (COPIA Y PEGA)
+================================================================================
+
+PROYECTO: Necropolitica Migracion 2026
+FECHA INICIO: 11 Enero 2026
+FECHA META: 11 Enero 2026 (mediodía)
+TIEMPO TOTAL: ~2 horas
+
+Imprima esto y marque conforme avance
+
+================================================================================
+FASE 1: PREPARACIÓN (5 minutos)
+================================================================================
+
+[ ] Tarea 1.1: Abrir STATUS_FINAL_PROYECTO_RESUMEN.txt
+    └─ Leer resumen ejecutivo (3 minutos)
+    └─ Entender el estado del proyecto
+    
+[ ] Tarea 1.2: Abrir PAPER_DRAFT_STRUCTURE.md
+    └─ Leer últimas 3 secciones (Methods, Results, Discussion)
+    └─ Familiarizarse con la estructura actual
+    
+[ ] Tarea 1.3: Abrir CODIGO_MARKDOWN_MAPAS_SCRIPT26.md
+    └─ Revisar bloques que necesita copiar
+    
+TIEMPO FASE 1: 5 minutos ✓
+
+Pausa: Beba agua, estire
+
+================================================================================
+FASE 2: INTEGRACIÓN DE FIGURAS (30-45 minutos)
+================================================================================
+
+SUB-FASE 2A: Agregar Sección 3.2 (Validación Espacial)
+
+[ ] 2A.1: En PAPER_DRAFT_STRUCTURE.md, buscar "## 3.2"
+          ¿EXISTE la sección 3.2?
+          □ SÍ → Pasar a 2A.2
+          □ NO → Pasar a 2A.3
+
+[ ] 2A.2: Si sección 3.2 EXISTE:
+          • Leer contenido actual
+          • Expandir con bloque de CODIGO_MARKDOWN_MAPAS_SCRIPT26.md
+          • Copiar: "## 3.2 Validación Espacial del Modelo" (completo)
+          • Pegar: Reemplazar sección existente o agregar debajo
+          
+[ ] 2A.3: Si sección 3.2 NO EXISTE:
+          • Buscar "## 3.1" (última subsección de sección 3)
+          • Posicionarse al final de 3.1
+          • Agregar salto de línea
+          • Copiar bloque "## 3.2 Validación Espacial del Modelo"
+          • Pegar completo (incl. ![Map_Model_Validation.png])
+          
+[ ] 2A.4: Verificar que se insertaron:
+          • [ ] Texto descriptivo (3 párrafos)
+          • [ ] ![Map_Model_Validation.png](03_Output/Figures/...)
+          • [ ] Caption con Figura N (usar número 4)
+          • [ ] Párrafo de interpretación
+
+TIEMPO SUB-FASE 2A: 10-15 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 2B: Actualizar Sección 4.1 (La Paradoja Digital)
+
+[ ] 2B.1: En PAPER_DRAFT_STRUCTURE.md, buscar "## 4.1"
+          ¿EXISTE la sección 4.1?
+          □ SÍ → Pasar a 2B.2
+          □ NO → Error (debería existir)
+
+[ ] 2B.2: Leer sección 4.1 actual
+          Anotar aquí lo que dice:
+          ________________________________________________
+          ________________________________________________
+
+[ ] 2B.3: En CODIGO_MARKDOWN_MAPAS_SCRIPT26.md, copiar:
+          "## 4.1 La Paradoja Digital (versión larga)"
+          (Incluye: descripción + scatter + mapas + interpretación)
+
+[ ] 2B.4: En PAPER_DRAFT_STRUCTURE.md, sección 4.1:
+          OPCIÓN A: Reemplazar por completo (si versión anterior es corta)
+          OPCIÓN B: Mezclar (si versión anterior tiene contenido específico)
+          
+          RECOMENDACIÓN: Opción A (versión new es más completa)
+
+[ ] 2B.5: Verificar que se insertó:
+          • [ ] Título: ## 4.1 La Paradoja Digital
+          • [ ] ![Digital_Paradox.png](03_Output/Figures/...) scatter
+          • [ ] Caption para Figura 3 (scatter)
+          • [ ] ![Map_Digital_Paradox.png](03_Output/Figures/...) mapas
+          • [ ] Caption para Figura 5 (mapas)
+          • [ ] Secciones: "Análisis visual", "Interpretación", "Conclusión"
+
+TIEMPO SUB-FASE 2B: 10-15 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 2C: Agregar Figuras 1-3 (Script 25)
+
+[ ] 2C.1: En CODIGO_MARKDOWN_INSERCION_FIGURAS.md, copiar:
+          Bloque para "Sección 3.2 - DESPUÉS de tabla de coeficientes"
+          (Incluye Forest Plot, Effects, Digital Scatter)
+
+[ ] 2C.2: En PAPER_DRAFT_STRUCTURE.md, sección 3 (Resultados):
+          • Buscar dónde está la TABLA DE COEFICIENTES
+          • Posicionarse DESPUÉS de la tabla
+          • Pegar bloque completo (incl. las 3 imágenes)
+
+[ ] 2C.3: Verificar que las 3 figuras se insertaron:
+          • [ ] ![Forest_Plot.png](03_Output/Figures/...)
+          • [ ] Caption: Figura 1 - Forest Plot
+          • [ ] ![Effects_Decomposition.png](03_Output/Figures/...)
+          • [ ] Caption: Figura 2 - Effects Decomposition
+          • [ ] ![Digital_Paradox.png](03_Output/Figures/...)
+          • [ ] Caption: Figura 3 - Digital Paradox (nota: duplicado en 4.1)
+
+TIEMPO SUB-FASE 2C: 10-15 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 2D: Actualizar Numeración de Figuras
+
+[ ] 2D.1: En el paper, buscar todos los "Figura N"
+          Reemplazar según la nueva numeración:
+          
+          [ ] Anterior "Figura ?" (cualquiera) → Verificar que sean 1-5
+          [ ] Forest Plot → Figura 1 ✓
+          [ ] Effects Decomposition → Figura 2 ✓
+          [ ] Digital Paradox scatter → Figura 3 ✓
+          [ ] Map Validation → Figura 4 ✓
+          [ ] Map Digital Paradox → Figura 5 ✓
+
+[ ] 2D.2: Verificar referencias cruzadas en texto:
+          Buscar "Ver Figura X" y asegurar que X sea correcto
+          
+          Ejemplos:
+          • "como muestra la Figura 1" (Forest) ✓
+          • "en la Figura 4 se observa" (Validation) ✓
+
+TIEMPO SUB-FASE 2D: 5 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 2E: Guardar y Compilar TEST
+
+[ ] 2E.1: GUARDAR archivo PAPER_DRAFT_STRUCTURE.md
+          (Ctrl+S o File → Save)
+
+[ ] 2E.2: Compilar a PDF TEST (verificar que funciona):
+          
+          OPCIÓN 1: Si tiene Pandoc instalado:
+          └─ Abrir terminal PowerShell en el directorio del proyecto
+          └─ Correr: pandoc PAPER_DRAFT_STRUCTURE.md -o PAPER_TEST.pdf
+          └─ Esperar (2-5 segundos)
+          
+          OPCIÓN 2: Si NO tiene Pandoc:
+          └─ Usar VSCode extension "Markdown PDF"
+          └─ Clic derecho en PAPER_DRAFT_STRUCTURE.md
+          └─ "Markdown PDF: Export (pdf)"
+          
+          OPCIÓN 3: Usar Typora o similar
+          └─ File → Export as PDF
+
+[ ] 2E.3: Verificar PDF generado:
+          □ Se abrió sin errores
+          □ Todas las imágenes se ven
+          □ No hay "![](broken path)" text
+          □ Figuras están en las secciones correctas
+
+          Si hay errores:
+          └─ Revisar rutas de imágenes (deben ser 03_Output/Figures/...)
+          └─ Revisar que no falten saltos de línea
+
+TIEMPO SUB-FASE 2E: 5 minutos
+
+TIEMPO TOTAL FASE 2: 45 minutos ✓
+
+Pausa: Camine 5 minutos
+
+================================================================================
+FASE 3: BIBLIOGRAFÍA (45-60 minutos)
+================================================================================
+
+SUB-FASE 3A: Crear archivo .bib
+
+[ ] 3A.1: Crear nuevo archivo:
+          • En VS Code: File → New File
+          • Nombre: REFERENCIAS_NECROPOLITICA_2026.bib
+          • Guardar en raíz del proyecto (mismo nivel que PAPER.md)
+
+[ ] 3A.2: Copiar referencias de GUIA_BIBLIOGRAFIA_REFERENCIAS.txt:
+          • Abrir: GUIA_BIBLIOGRAFIA_REFERENCIAS.txt
+          • Copiar: Sección "REFERENCIAS SUGERIDAS POR CATEGORÍA" (todas)
+          • Pegar en: REFERENCIAS_NECROPOLITICA_2026.bib
+          
+          ¿CUÁNTAS REFERENCIAS?
+          └─ 20 referencias (5 por categoría × 4 categorías)
+
+[ ] 3A.3: Verificar formato:
+          Cada referencia debe tener estructura:
+          @tipo{key,
+            autor = "...",
+            título = "...",
+            año = ...,
+            ...
+          }
+
+[ ] 3A.4: GUARDAR archivo .bib
+          (Ctrl+S)
+
+TIEMPO SUB-FASE 3A: 15 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 3B: Integrar citas en el paper
+
+[ ] 3B.1: En PAPER_DRAFT_STRUCTURE.md, integrar citas [@key]:
+          
+          LUGARES OBLIGATORIOS:
+          
+          ABSTRACT:
+          [ ] Cita sobre metodología SAR (usar: [@LeSage2009] o [@Anselin1988])
+          
+          INTRODUCCIÓN:
+          [ ] Cita sobre migración Ecuador (usar: [@INEC2022] o [@Lara2021])
+          [ ] Cita sobre econometría espacial (usar: [@Anselin1988])
+          
+          METHODS/RESULTADOS:
+          [ ] Cita sobre especificación SAR (usar: [@Elhorst2014])
+          [ ] Cita sobre Moran I test (usar: [@Moran1950])
+          
+          SECCIÓN 4.1 (PARADOJA DIGITAL):
+          [ ] Cita sobre internet y empleo (usar: [@Aker2010])
+          [ ] Cita sobre búsqueda laboral (usar: [@Blancas2019])
+          [ ] Cita sobre movilidad (usar: [@Poutvaara2008])
+
+          FORMATO CORRECTO EN MARKDOWN:
+          └─ "Internet facilita empleo [@Aker2010]."
+          └─ "Aker & Mbiti [@Aker2010] demuestran..."
+
+[ ] 3B.2: Verificar que TODAS las referencias usadas estén en .bib:
+          Buscar en PAPER.md cada [@key]
+          Anotar las keys usadas:
+          ________________________________________________
+          ________________________________________________
+
+[ ] 3B.3: Eliminar referencias NO usadas:
+          Si alguna referencia en .bib no se cita en paper:
+          └─ Buscar en PAPER.md si se menciona
+          └─ Si NO se menciona, ELIMINAR de .bib
+          
+          (Opcional: Para mantener clean el archivo)
+
+[ ] 3B.4: GUARDAR archivo PAPER_DRAFT_STRUCTURE.md
+          (Ctrl+S)
+
+TIEMPO SUB-FASE 3B: 20 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 3C: Compilar con bibliografía
+
+[ ] 3C.1: Verificar que ambos archivos existen:
+          [ ] PAPER_DRAFT_STRUCTURE.md (con citas)
+          [ ] REFERENCIAS_NECROPOLITICA_2026.bib (con 20 refs)
+
+[ ] 3C.2: Compilar con Pandoc + bibliografía:
+          
+          OPCIÓN 1: PowerShell (Windows):
+          ────────────────────────────────
+          cd "d:\...\PROJ_Necropolitica_Migracion_2026"
+          
+          pandoc PAPER_DRAFT_STRUCTURE.md `
+            --bibliography=REFERENCIAS_NECROPOLITICA_2026.bib `
+            -o PAPER_NECROPOLITICA_2026_FINAL.pdf
+          
+          OPCIÓN 2: Bash (Linux/Mac):
+          ───────────────────────────
+          cd ~/..../PROJ_Necropolitica_Migracion_2026
+          
+          pandoc PAPER_DRAFT_STRUCTURE.md \
+            --bibliography=REFERENCIAS_NECROPOLITICA_2026.bib \
+            -o PAPER_NECROPOLITICA_2026_FINAL.pdf
+
+[ ] 3C.3: Esperar a que compile:
+          ⏳ Tiempo esperado: 5-10 segundos
+          
+          ¿Mensajes de error?
+          [ ] NO → Ir a 3C.4
+          [ ] SÍ → Ver sección TROUBLESHOOTING al final
+
+[ ] 3C.4: Verificar PDF generado:
+          □ Archivo existe: PAPER_NECROPOLITICA_2026_FINAL.pdf
+          □ Tamaño > 1 MB (tiene contenido)
+          □ Se abre sin errores
+
+TIEMPO SUB-FASE 3C: 10-15 minutos
+
+TIEMPO TOTAL FASE 3: 45-60 minutos ✓
+
+Pausa: Coma algo, descanse
+
+================================================================================
+FASE 4: VALIDACIÓN FINAL (15-30 minutos)
+================================================================================
+
+SUB-FASE 4A: Revisar contenido
+
+[ ] 4A.1: Abrir PDF: PAPER_NECROPOLITICA_2026_FINAL.pdf
+
+[ ] 4A.2: Verificar FIGURAS:
+          [ ] Página con Forest Plot (Figura 1) → Nítida y visible
+          [ ] Página con Effects Decomp (Figura 2) → Nítida y visible
+          [ ] Página con Digital scatter (Figura 3) → Nítida y visible
+          [ ] Página con Map Validation (Figura 4) → Nítida y visible
+          [ ] Página con Map Digital (Figura 5) → Nítida y visible
+
+[ ] 4A.3: Verificar CAPTIONS:
+          [ ] Cada figura tiene número (Figura N)
+          [ ] Cada figura tiene título descriptivo
+          [ ] Captions mencionen estadísticas clave
+
+[ ] 4A.4: Verificar ESTADÍSTICAS en texto:
+          [ ] Menciona R² = 0.8934 ✓
+          [ ] Menciona ρ = 0.3000 ✓
+          [ ] Menciona Moran I p=0.404 ✓
+          [ ] Tabla con 7 coeficientes presente ✓
+
+[ ] 4A.5: Verificar REFERENCIAS:
+          [ ] Sección "References" existe al final
+          [ ] Todas las citas en texto están en References
+          [ ] Formato consistente (autor, año, título, revista)
+          [ ] NO hay referencias vacías o incompletas
+
+TIEMPO SUB-FASE 4A: 10 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 4B: Control ortográfico y formato
+
+[ ] 4B.1: Lectura rápida de resumen y conclusión:
+          Buscar:
+          [ ] Errores tipográficos (palabras mal deletreadas)
+          [ ] Inconsistencias de numeración (Figura 1, 2, 3... sin saltos)
+          [ ] Párrafos incompletos (terminen con . o ; coherente)
+          [ ] Acentos y caracteres especiales se ven correctamente
+
+[ ] 4B.2: Verificar que PDF imprime correctamente:
+          [ ] Descargar como PDF si estaba en navegador
+          [ ] Clic derecho → Print Preview
+          [ ] Verificar: Márgenes OK, texto legible, figuras OK
+
+TIEMPO SUB-FASE 4B: 10 minutos
+
+─────────────────────────────────────────────────────────────────
+
+SUB-FASE 4C: Preparación para envío
+
+[ ] 4C.1: Renombrar archivo a nombre FINAL:
+          Cambiar de: PAPER_NECROPOLITICA_2026_FINAL.pdf
+          A: NECROPOLITICA_2026_FINAL.pdf (opcional, más corto)
+          
+          O dejar como está si prefiere
+
+[ ] 4C.2: Copiar a carpeta de BACKUP:
+          [ ] Crear carpeta: 04_Output/FINAL_PAPER/
+          [ ] Copiar: NECROPOLITICA_2026_FINAL.pdf
+          [ ] Copiar: REFERENCES_NECROPOLITICA_2026.bib
+          [ ] Copiar: PAPER_DRAFT_STRUCTURE.md
+          
+          (Para tener backup en caso de accidente)
+
+[ ] 4C.3: Anotar meta-información:
+          
+          Fecha completada: ________________
+          Versión: ________________________
+          Total figuras: 5 ✓
+          Total referencias: 20 ✓
+          Total páginas: _____ (escriba el número del PDF)
+          
+          Hallazgo principal: La Paradoja Digital
+          (Internet FACILITA migración, no la frena)
+
+TIEMPO SUB-FASE 4C: 5 minutos
+
+TIEMPO TOTAL FASE 4: 25 minutos ✓
+
+================================================================================
+FASE 5: POSTERIORIDAD (Próximos pasos después de hoy)
+================================================================================
+
+[ ] 5.1: SELECCIONAR REVISTA TARGET
+         Opciones:
+         □ Regional Science and Urban Economics
+         □ International Migration Review
+         □ Journal of Regional Science
+         □ Estudios Económicos
+         
+         Anotación: _______________________________
+
+[ ] 5.2: PREPARAR LETTER TO EDITOR
+         Incluir:
+         □ Justificación del estudio (gap en literatura)
+         □ Novedad del hallazgo (Paradoja Digital)
+         □ Importancia para política pública
+         □ Contribución metodológica (SAR model)
+
+[ ] 5.3: FORMATING SEGÚN REVISTA
+         Verificar requirements:
+         □ Formato citación (APA, Chicago, etc.)
+         □ Máximo de figuras (generalmente 8)
+         □ Máximo de referencias (generalmente 30)
+         □ Limite de palabras (generalmente 8000-10000)
+
+[ ] 5.4: REVISAR ANTES DE ENVIAR
+         [ ] Verificar plagiarism (opcional: Turnitin)
+         [ ] Leer 1 vez más por typos
+         [ ] Pedir a colega que lea (si disponible)
+         [ ] Preparar statement of contribution
+
+[ ] 5.5: ENVIAR A REVISTA
+         □ Crear cuenta en plataforma de journal
+         □ Upload: PDF + Cover letter + referencias
+         □ Anotar: Fecha envío: _______________
+         □ Anotar: Manuscrito ID: ____________
+
+TIEMPO FASE 5: 2-4 horas (próximo día)
+
+================================================================================
+TROUBLESHOOTING (Si algo falla)
+================================================================================
+
+PROBLEMA 1: "Error: pandoc not found"
+SOLUCIÓN:
+  [ ] Instalar Pandoc: https://pandoc.org/installing.html
+  [ ] Reiniciar terminal
+  [ ] Reintentar comando
+
+PROBLEMA 2: "Image file not found: 03_Output/Figures/..."
+SOLUCIÓN:
+  [ ] Verificar que directorio 03_Output/Figures/ EXISTE
+  [ ] Verificar que PNG files están ahí (con Get-ChildItem)
+  [ ] Verificar que ruta en markdown NO tiene backslashes
+      ✓ Correcto: 03_Output/Figures/Archivo.png
+      ✗ Incorrecto: 03_Output\Figures\Archivo.png
+
+PROBLEMA 3: "References section doesn't appear in PDF"
+SOLUCIÓN:
+  [ ] Verificar que archivo .bib tiene formato correcto
+  [ ] Verificar que al menos 1 [@key] en paper
+  [ ] Correr: pandoc ... --bibliography=... (incluir --csl=apa.csl)
+  [ ] Descargar apa.csl si no lo tiene
+
+PROBLEMA 4: "Figuras se ven borrosas o pequeñas"
+SOLUCIÓN:
+  [ ] Son PNG a 300 dpi, debe verse nítido
+  [ ] Si se ve mal: puede ser lector PDF
+      └─ Probar con Adobe Reader (mejor que navegador)
+  [ ] Verificar zoom de PDF (debe estar 100%)
+
+PROBLEMA 5: "Referencias tienen símbolos raros (acentos, ñ)"
+SOLUCIÓN:
+  [ ] Guardar .bib en UTF-8 encoding
+  [ ] En VS Code: Clic inferior derecho → "UTF-8"
+  [ ] Recompilar con Pandoc
+
+PROBLEMA 6: "No tengo Pandoc instalado y no quiero instalarlo"
+ALTERNATIVAS:
+  [ ] Usar VSCode extension "Markdown PDF" (más fácil)
+  [ ] Usar Typora (interfaz gráfica)
+  [ ] Usar Google Docs (upload markdown)
+  [ ] Copiar/pegar en Word y exportar a PDF
+
+================================================================================
+RESUMEN: TIEMPO TOTAL ESTIMADO
+================================================================================
+
+Fase 1 (Preparación):           5 minutos
+Fase 2 (Figuras):              45 minutos
+Fase 3 (Bibliografía):         60 minutos
+Fase 4 (Validación):           25 minutos
+                            ─────────────
+TOTAL:                        135 minutos
+                          = ~2.25 horas
+
+CON IMPREVISTOS: Agregar 15-30 minutos más
+TIEMPO TOTAL CON BUFFO: ~3 horas
+
+TIMELINE SUGERIDO:
+  Inicio: 11 Enero 08:00 AM
+  Fin esperado: 11 Enero 11:00 AM
+  Márgen: Mediodía (si algo se retrasa)
+
+================================================================================
+CHECKLIST FINAL (ANTES DE DECLARAR COMPLETADO)
+================================================================================
+
+Marque conforme complete cada sección:
+
+PHASE 1: Preparación
+  [ ] Leí resumen del proyecto
+  [ ] Entiendo los 5 hallazgos principales
+  [ ] Tengo abiertas todas las referencias necesarias
+
+PHASE 2: Integración de figuras
+  [ ] Sección 3.2 (Validación Espacial) insertada
+  [ ] Sección 4.1 (Paradoja Digital) actualizada
+  [ ] Figuras 1-3 (Script 25) insertadas
+  [ ] Numeración de figuras actualizada (1-5)
+  [ ] Paper TEST compilado exitosamente
+  [ ] Todas las 5 figuras visibles en PDF TEST
+
+PHASE 3: Bibliografía
+  [ ] Archivo .bib creado con 20 referencias
+  [ ] Citas [@key] integradas en el paper (mín. 10)
+  [ ] PDF FINAL compilado con bibliografía
+  [ ] Sección "References" visible en PDF FINAL
+  [ ] Todas las citas en texto tienen entrada en References
+
+PHASE 4: Validación
+  [ ] Todas las 5 figuras nítidas en PDF FINAL
+  [ ] Captions correctos (Figura 1-5)
+  [ ] Estadísticas mencionadas (R², ρ, p-values)
+  [ ] Tabla con 7 coeficientes presente
+  [ ] Sin errores tipográficos evidentes
+
+PHASE 5: Backup
+  [ ] PDF FINAL guardado en 04_Output/FINAL_PAPER/
+  [ ] .bib guardado en 04_Output/FINAL_PAPER/
+  [ ] PAPER_DRAFT.md guardado en 04_Output/FINAL_PAPER/
+
+STATUS FINAL:
+  ✅ Paper completamente listo para envío a revista
+  ✅ Tiempo: ~ 2.25 horas
+  ✅ Próximo: Seleccionar revista y preparar cover letter
+
+================================================================================
+¡ÉXITO EN LA PUBLICACIÓN!
+================================================================================
+
+PREGUNTAS FINALES ANTES DE ENVIAR:
+
+1. ¿Le gusta el paper así escrito?
+   [ ] SÍ → Enviar a revista
+   [ ] NO → Hacer cambios antes de enviar
+
+2. ¿Revisó un colega?
+   [ ] SÍ, aprobó → Enviar
+   [ ] NO → Recomendado hacerlo antes
+
+3. ¿Verificó plagio (turnitin)?
+   [ ] SÍ, OK → Enviar
+   [ ] NO → Opcional (recomendado para submisiones)
+
+4. ¿Tiene journal target seleccionada?
+   [ ] SÍ → Seguir requirements exactamente
+   [ ] NO → Elegir de: Regional Science / International Migration / Dev Econ
+
+ESTIMADO DE REVISIÓN PEER: 4-6 meses
+REVISIÓN ESPERADA: Q3-Q4 2026
+
+Cuidado: Los revisores pueden pedir cambios. Mantenga el código y datos
+         en caso que pida reproducibilidad.
+
+================================================================================
+FIN DE CHECKLIST
+================================================================================
+Imprima, lleve a su mesa de trabajo, y marque conforme avance.
+
+¡Adelante!

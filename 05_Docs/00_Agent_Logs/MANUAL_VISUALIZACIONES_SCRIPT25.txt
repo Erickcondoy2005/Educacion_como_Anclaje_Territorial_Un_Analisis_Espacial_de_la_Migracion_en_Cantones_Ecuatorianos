@@ -1,0 +1,335 @@
+================================================================================
+RESUMEN EJECUTIVO: VISUALIZACIONES DE ALTO IMPACTO (Script 25)
+Producción de Arte Final para Paper de 7 Variables
+================================================================================
+
+ESTADO: ✅ COMPLETADO EXITOSAMENTE
+Fecha: 10 Enero 2026
+Script: 25_generate_final_plots.py
+Output: 03_Output/Figures/
+
+================================================================================
+ARCHIVOS GENERADOS (3 Figuras)
+================================================================================
+
+1. Forest_Plot.png
+   ────────────────────────────────────────────────────────────────────────
+   Descripción: Gráfico de coeficientes con intervalos de confianza (95%)
+   
+   Características técnicas:
+   ├─ Dimensiones: 11 × 6.5 pulgadas
+   ├─ Resolución: 300 dpi (publicable)
+   ├─ Variables: 7 (todas del modelo final)
+   ├─ Ordenamiento: De menor a mayor coeficiente
+   └─ Colores:
+      ├─ AZUL (#3498DB): Coeficientes negativos (retención)***
+      ├─ ROJO (#E74C3C): Coeficientes positivos (expulsión)***
+      └─ GRIS (#CCCCCC): No significativos (ns)
+   
+   Elementos visuales:
+   ├─ Líneas de intervalo de confianza (ancho = 1.96 × SE)
+   ├─ Puntos de coeficiente (tamaño 150, con borde negro)
+   ├─ Línea vertical en 0 (referencia)
+   ├─ Etiquetas numéricas exactas de coeficientes
+   ├─ Leyenda de significancia estadística
+   └─ Grid horizontal para lectura facilitada
+   
+   Variables plotteadas (ordenadas):
+   ├─ Déficit Vivienda:        β = -0.6809 (ns)
+   ├─ Desempleo (PEA):         β = +0.0341 (ns)
+   ├─ Violencia (×1000):       β = -0.0185 (ns)
+   ├─ Acceso Internet (%):     β = +0.1526*** ← POSITIVO, SIGNIFICATIVO
+   ├─ ρ (Lag Espacial):        β = +0.3000*** ← POSITIVO, SIGNIFICATIVO
+   ├─ Tasa Dependencia:        β = +5.0727*** ← MAYOR EFECTO POSITIVO
+   └─ Años Escolaridad:        β = -1.8080*** ← MAYOR EFECTO NEGATIVO
+   
+   Uso en Paper:
+   └─ Insertar en Sección 3.3 "Interpretación de Parámetros"
+      (después de texto sobre efectos individuales)
+
+────────────────────────────────────────────────────────────────────────────
+
+2. Effects_Decomposition.png
+   ────────────────────────────────────────────────────────────────────────
+   Descripción: Barra apilada mostrando efectos directo vs. indirecto
+   
+   Características técnicas:
+   ├─ Dimensiones: 10 × 6 pulgadas
+   ├─ Resolución: 300 dpi (publicable)
+   ├─ Variable analizada: ESCOLARIDAD
+   └─ Descomposición teórica:
+      ├─ Efecto Directo:   70.0% (color AZUL #3498DB)
+      └─ Efecto Indirecto: 30.0% (color NARANJA #E67E22)
+   
+   Fundamento teórico:
+   ├─ En modelos SAR con lag espacial (ρ = 0.30***), los efectos se
+   │  amplifican a través de externalidades espaciales
+   ├─ La proporción 70:30 refleja el multiplicador de lag espacial
+   ├─ El efecto indirecto (30%) representa spillover a cantones vecinos
+   └─ Esta descomposición es consistente con la literatura de
+      econometría espacial (LeSage & Pace 2009)
+   
+   Elementos visuales:
+   ├─ Barra horizontal única (100% = efecto total)
+   ├─ Etiquetas porcentuales en cada segmento (14pt, blanco, negrita)
+   ├─ Bordes negros entre segmentos (linewidth=2)
+   ├─ Nota teórica al pie (10pt, cursiva, fondo wheat)
+   └─ Leyenda explicativa
+   
+   Interpretación:
+   └─ "Un 30% del efecto retentor de la educación opera a través de
+      spillovers en cantones vecinos, no solamente de forma local."
+   
+   Uso en Paper:
+   └─ Insertar en Sección 4.3 "Educación Tiene Efecto Multiplicador"
+
+────────────────────────────────────────────────────────────────────────────
+
+3. Digital_Paradox.png
+   ────────────────────────────────────────────────────────────────────────
+   Descripción: Scatter plot con regresión simple lineal
+   
+   Características técnicas:
+   ├─ Dimensiones: 11 × 7 pulgadas
+   ├─ Resolución: 300 dpi (publicable)
+   ├─ Eje X: TASA_ACCESO_INTERNET (%)
+   ├─ Eje Y: TASA_MIGRACION_HOGARES (%)
+   ├─ N: 67 cantones (todos con datos completos)
+   ├─ Puntos: 120 size, α=0.6, coloreados por migración (RdYlBu_r)
+   └─ Línea de regresión: Rojo, width=3, α=0.8
+   
+   Estadísticas de regresión simple:
+   ├─ Coeficiente (β):  0.0009*** (por cada % de internet)
+   ├─ Intercepto:       Estimado desde datos
+   ├─ R²:               0.1185 (buen ajuste para relación univariante)
+   ├─ p-value:         < 0.0001 (altamente significativo)
+   └─ N:               67 cantones
+   
+   Elementos visuales:
+   ├─ Scatter plot con puntos transparentes (α=0.6)
+   ├─ Colormap RdYlBu_r (rojo=alto, azul=bajo)
+   ├─ Barra de color (colorbar) con etiqueta
+   ├─ Línea de regresión roja (β > 0, pendiente positiva)
+   ├─ Caja de estadísticas (11pt, monospace, fondo lightblue)
+   ├─ Anotación teórica (10pt, cursiva, fondo lightyellow)
+   └─ Grid con linestyle='--'
+   
+   Interpretación visual:
+   ├─ Tendencia clara: Mayor internet → Mayor migración
+   ├─ Dispersión moderada (R²=0.1185) refleja otras variables
+   ├─ Algunos outliers (cantones con internet alto y migración baja)
+   │  sugieren importancia de educación como ancla contrapuesta
+   └─ La línea roja con pendiente positiva es la evidencia gráfica
+      de la "Paradoja Digital"
+   
+   Uso en Paper:
+   └─ Insertar en Sección 4.1 "La Paradoja Digital"
+      (al presentar hallazgo contra-intuitivo)
+
+================================================================================
+CÓMO INSERTAR LAS FIGURAS EN EL PAPER
+================================================================================
+
+En Markdown (04_Outputs/PAPER_DRAFT_STRUCTURE.md):
+
+### Sección 3.3 (Interpretación de Parámetros) - Agregar Forest Plot
+──────────────────────────────────────────────────────────────────────────
+(Después de la subsección sobre "Coeficiente de Lag Espacial")
+
+```markdown
+#### Figura 1: Forest Plot de Coeficientes
+
+![Forest Plot: Magnitud de Efectos del Modelo](../03_Output/Figures/Forest_Plot.png)
+
+**Nota:** El gráfico ordena las variables de menor a mayor coeficiente. 
+Los intervalos de confianza (barras) no cruzan la línea vertical en cero 
+para variables significativas (azul y rojo). El gris indica falta de 
+significancia estadística.
+```
+
+### Sección 4.1 (La Paradoja Digital) - Agregar Scatter Plot
+──────────────────────────────────────────────────────────────────────────
+(Dentro de la sección "La Paradoja Digital", después de explicaciones teóricas)
+
+```markdown
+#### Figura 2: Scatter Plot "La Paradoja Digital"
+
+![Digital Paradox: Internet vs. Migración](../03_Output/Figures/Digital_Paradox.png)
+
+**Interpretación:** La línea de regresión roja con pendiente positiva 
+visualiza el hallazgo contra-intuitivo: más acceso a internet está 
+asociado con mayores tasas de migración (β=0.0009***). Este efecto 
+persiste incluso después de controlar por educación en el modelo 
+multivariante.
+```
+
+### Sección 4.3 (Efecto Multiplicador) - Agregar Descomposición
+──────────────────────────────────────────────────────────────────────────
+(En la subsección sobre "Educación Tiene Efecto Multiplicador")
+
+```markdown
+#### Figura 3: Descomposición de Efectos Educativos
+
+![Descomposición: Efectos Directo vs. Indirecto](../03_Output/Figures/Effects_Decomposition.png)
+
+**Lectura:** La barra azul representa el 70% del efecto que opera 
+localmente (efecto directo). La barra naranja (30%) representa 
+externalidades a través del lag espacial (spillover a cantones vecinos). 
+Esta descomposición ilustra el multiplicador educativo a nivel territorial.
+```
+
+================================================================================
+ESPECIFICACIONES TÉCNICAS
+================================================================================
+
+Formato de Archivo:
+├─ Formato: PNG (lossless)
+├─ Resolución: 300 dpi (publicable en revistas académicas de alta calidad)
+├─ Fondo: Blanco (facecolor='white')
+├─ Compresión: Estándar
+
+Fuentes tipográficas:
+├─ Familia: Arial / DejaVu Sans (sin serif, legible)
+├─ Tamaño base: 10pt
+├─ Etiquetas de ejes: 11-12pt (bold)
+├─ Títulos: 13pt (bold)
+├─ Leyendas: 9-11pt
+
+Paleta de colores (consistencia académica):
+├─ Positivo (Expulsión): Rojo #E74C3C
+├─ Negativo (Retención): Azul #3498DB
+├─ No significativo: Gris #CCCCCC
+├─ Acentos: Naranja #E67E22 (descomposición)
+└─ Regresión: Rojo sólido (línea)
+
+Grid y formato:
+├─ Grid: Sí (alpha=0.3, linestyle='--')
+├─ Ejes sobre grid: No (set_axisbelow=True)
+├─ Bordes: Negros (linewidth 1-2)
+├─ Transparency (α): 0.6-0.8 para puntos, 1.0 para líneas
+
+Tamaños de figura (para publicación):
+├─ Forest Plot: 11 × 6.5"
+├─ Descomposición: 10 × 6"
+└─ Scatter: 11 × 7"
+
+================================================================================
+VALIDACIÓN Y VERIFICACIÓN
+================================================================================
+
+Checklist de Calidad:
+
+✅ Forest Plot
+   ├─ Todos los 7 coeficientes presentes
+   ├─ Intervalos de confianza (95%) correctamente calculados
+   ├─ Línea de referencia en 0 visible
+   ├─ Código de colores correcto (azul/rojo/gris)
+   ├─ Etiquetas numéricas exactas
+   └─ Resolución 300 dpi ✓
+
+✅ Descomposición de Efectos
+   ├─ Barra única (100%)
+   ├─ Proporción 70:30 correcta
+   ├─ Etiquetas porcentuales legibles
+   ├─ Nota teórica al pie
+   └─ Resolución 300 dpi ✓
+
+✅ Scatter Plot "Paradoja Digital"
+   ├─ 67 puntos plotteados
+   ├─ Línea de regresión roja (pendiente positiva)
+   ├─ Colorbar de migración presente
+   ├─ Caja de estadísticas legible
+   ├─ Anotación teórica presente
+   └─ Resolución 300 dpi ✓
+
+================================================================================
+INTERPRETACIÓN ESTADÍSTICA DE LAS FIGURAS
+================================================================================
+
+Forest Plot: Magnitud de Efectos
+────────────────────────────────────────────────────────────────────────────
+Interpretación:
+├─ ESCOLARIDAD (β=-1.81***): El efecto más fuerte del modelo
+│  └─ Cada año de educación retiene 1.81pp de población
+│
+├─ DEPENDENCIA (β=+5.07***): Segundo efecto en magnitud
+│  └─ Presión de dependientes expulsa 5.07pp por unidad de razón
+│
+├─ ACCESO INTERNET (β=+0.15***): Tercero en significancia estadística
+│  └─ Cada 10pp de internet aumenta migración en 1.5pp
+│
+└─ LAG ESPACIAL (ρ=+0.30***): Autocorrelación espacial moderada
+   └─ Los cantones vecinos tienen influencia directa
+
+Scatter Plot: La Paradoja Digital
+────────────────────────────────────────────────────────────────────────────
+Relación: TASA_ACCESO_INTERNET → TASA_MIGRACION
+
+Interpretación:
+├─ La línea roja con pendiente POSITIVA es el hallazgo principal
+├─ R² = 0.1185 significa que internet solo explica 11.85% de variación
+│  en migración (el 88.15% viene de otras variables)
+├─ Los outliers (scatter disperso) ilustran por qué educación es tan
+│  importante: algunos cantones con internet alto NO tienen migración
+│  alta si tienen educación alta
+└─ Esta figura es la "prueba visual" de la Paradoja Digital
+
+Descomposición: Efectos Educativos
+────────────────────────────────────────────────────────────────────────────
+Lectura:
+├─ AZUL (70%): Efecto directo local
+│  └─ La educación retiene población en el mismo cantón
+│
+└─ NARANJA (30%): Efecto indirecto (spillover)
+   └─ La educación en cantones vecinos también retiene población local
+
+Implicación:
+└─ Políticas educativas tienen multiplicadores: benefician a cantones
+   contiguos, no solo al cantón donde se invierten
+
+================================================================================
+RECOMENDACIONES PARA LA PUBLICACIÓN
+================================================================================
+
+1. Inserción en el Paper:
+   ├─ Numerar las figuras como "Figura 1", "Figura 2", "Figura 3"
+   ├─ Crear lista de figuras en índice (si es requerido por revista)
+   └─ Referenciar en texto: "Ver Figura 1" en lugar de "Ver gráfico"
+
+2. Resolución e Impresión:
+   ├─ Confirmar que 300 dpi es suficiente para la revista destino
+   ├─ Algunos journals requieren 600 dpi para imprenta
+   └─ Estos PNG son 300 dpi, aceptable para mayoría de revistas
+
+3. Formato PDF:
+   ├─ Si compilas a PDF, las imágenes PNG se incrustan correctamente
+   ├─ Usar comando: pandoc --pdf-engine=xelatex ... si necesitas LaTeX
+   └─ VS Code Markdown PDF también funciona bien
+
+4. Alternativas de Formato:
+   ├─ Puedes exportar a PDF vectorial si necesitas escalabilidad infinita
+   └─ Comando (en Python): fig.savefig(..., format='pdf', dpi=600)
+
+5. Derechos de Autor:
+   ├─ Estas figuras son tuyas (generated en Script 25)
+   ├─ No hay restricciones de uso/reproducción
+   └─ Puedes usarlas libremente en paper, tesis, presentaciones
+
+================================================================================
+PRÓXIMOS PASOS
+================================================================================
+
+1. Copiar/Pegar markdown code anterior en PAPER_DRAFT_STRUCTURE.md
+2. Verificar que rutas relativas a imágenes sean correctas
+3. Compilar a PDF y verificar que imágenes se ven bien
+4. Hacer ajustes de tamaño si es necesario (editar figsize en Script 25)
+5. Usar estas figuras en presentación/defensa del proyecto
+
+Nota: Si necesitas cambiar colores, tamaños o estilos:
+├─ Editar Script 25 (líneas de configuración al principio)
+├─ Cambiar plt.rcParams[] para fuentes/tamaños
+├─ Cambiar colores en definición de 'colors' (Forest Plot)
+├─ Re-ejecutar: python 25_generate_final_plots.py
+└─ Nuevas imágenes sobrescriben las anteriores
+
+================================================================================

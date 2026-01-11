@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de Figuras Integradas - Necropolitica 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 0.9em;
+        }
+
+        .status {
+            text-align: center;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 4px;
+        }
+
+        .status.success {
+            color: #2e7d32;
+        }
+
+        .figures-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .figure-card {
+            background: #f5f5f5;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .figure-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .figure-number {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .figure-content {
+            padding: 20px;
+        }
+
+        .figure-title {
+            color: #667eea;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .figure-location {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .figure-location strong {
+            color: #333;
+        }
+
+        .figure-file {
+            background: #e8eaf6;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85em;
+            margin: 10px 0;
+            word-break: break-all;
+        }
+
+        .figure-size {
+            color: #999;
+            font-size: 0.85em;
+            margin: 8px 0;
+        }
+
+        .figure-description {
+            color: #555;
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .summary {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 30px;
+        }
+
+        .summary h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .summary-item {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            font-size: 0.95em;
+        }
+
+        .summary-item::before {
+            content: "✓";
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            background: #4caf50;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 25px;
+            margin-right: 12px;
+            font-weight: bold;
+        }
+
+        .next-steps {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+
+        .next-steps h2 {
+            color: #e65100;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .next-steps ol {
+            margin-left: 20px;
+        }
+
+        .next-steps li {
+            margin: 8px 0;
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #999;
+            font-size: 0.85em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .figures-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>📊 Verificación de Integración de Figuras</h1>
+        <p class="subtitle">Proyecto: Necropolitica y Migración - Ecuador 2022</p>
+
+        <div class="status success">
+            ✅ INTEGRACIÓN COMPLETADA EXITOSAMENTE
+            <br><small>5 de 5 figuras integradas en paper | 10 de enero de 2026, 23:20 UTC</small>
+        </div>
+
+        <div class="figures-grid">
+            <!-- Figura 1 -->
+            <div class="figure-card">
+                <div class="figure-number">1️⃣</div>
+                <div class="figure-content">
+                    <div class="figure-title">Mapas de Validación</div>
+                    <div class="figure-location">
+                        <strong>Sección:</strong> 3.2 (Línea 125)
+                    </div>
+                    <div class="figure-file">Map_Model_Validation.png</div>
+                    <div class="figure-size">📦 Tamaño: 512.9 KB | 🎨 Formato: PNG 300 dpi</div>
+                    <div class="figure-description">
+                        3 paneles: Datos reales, Predicciones del modelo, Residuos. Valida que el modelo SAR capturó
+                        bien la estructura espacial.
+                    </div>
+                    <div class="status-badge">✓ Insertado</div>
+                </div>
+            </div>
+
+            <!-- Figura 2 -->
+            <div class="figure-card">
+                <div class="figure-number">2️⃣</div>
+                <div class="figure-content">
+                    <div class="figure-title">Forest Plot</div>
+                    <div class="figure-location">
+                        <strong>Sección:</strong> 3.3 (Línea 210)
+                    </div>
+                    <div class="figure-file">Forest_Plot.png</div>
+                    <div class="figure-size">📦 Tamaño: 210.7 KB | 🎨 Formato: PNG 300 dpi</div>
+                    <div class="figure-description">
+                        Intervalos de confianza 95% para 7 coeficientes. Muestra jerarquía: Educación > Dependencia >
+                        Internet
+                    </div>
+                    <div class="status-badge">✓ Insertado</div>
+                </div>
+            </div>
+
+            <!-- Figura 3 -->
+            <div class="figure-card">
+                <div class="figure-number">3️⃣</div>
+                <div class="figure-content">
+                    <div class="figure-title">Scatter Plot</div>
+                    <div class="figure-location">
+                        <strong>Sección:</strong> 4.1 (Línea 319)
+                    </div>
+                    <div class="figure-file">Digital_Paradox.png</div>
+                    <div class="figure-size">📦 Tamaño: 426.3 KB | 🎨 Formato: PNG 300 dpi</div>
+                    <div class="figure-description">
+                        67 cantones, relación Internet vs. Migración. Pendiente positiva: Internet facilita, no retiene.
+                    </div>
+                    <div class="status-badge">✓ Insertado</div>
+                </div>
+            </div>
+
+            <!-- Figura 4 -->
+            <div class="figure-card">
+                <div class="figure-number">4️⃣</div>
+                <div class="figure-content">
+                    <div class="figure-title">Descomposición de Efectos</div>
+                    <div class="figure-location">
+                        <strong>Sección:</strong> 4.3 (Línea 406)
+                    </div>
+                    <div class="figure-file">Effects_Decomposition.png</div>
+                    <div class="figure-size">📦 Tamaño: 189.1 KB | 🎨 Formato: PNG 300 dpi</div>
+                    <div class="figure-description">
+                        Barra apilada (70% directo, 30% spillover). Efecto multiplicador educativo en territorios
+                        vecinos.
+                    </div>
+                    <div class="status-badge">✓ Insertado</div>
+                </div>
+            </div>
+
+            <!-- Figura 5 -->
+            <div class="figure-card">
+                <div class="figure-number">5️⃣</div>
+                <div class="figure-content">
+                    <div class="figure-title">Mapas de Paradoja Digital</div>
+                    <div class="figure-location">
+                        <strong>Sección:</strong> 4.4 (Línea 448)
+                    </div>
+                    <div class="figure-file">Map_Digital_Paradox.png</div>
+                    <div class="figure-size">📦 Tamaño: 446.7 KB | 🎨 Formato: PNG 300 dpi</div>
+                    <div class="figure-description">
+                        2 paneles: Migración (rojo) vs. Internet (azul). Muestran coincidencia geográfica en zonas
+                        urbanas.
+                    </div>
+                    <div class="status-badge">✓ Insertado</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="summary">
+            <h2>📈 Resumen de Integración</h2>
+            <div class="summary-item">Figuras insertadas: <strong>5 / 5</strong> (100%)</div>
+            <div class="summary-item">Rutas verificadas: <strong>../03_Output/Figures/*</strong></div>
+            <div class="summary-item">Tamaño total figuras: <strong>~1.78 MB</strong></div>
+            <div class="summary-item">Líneas agregadas: <strong>+146 líneas</strong> (414 → 560)</div>
+            <div class="summary-item">Interpretaciones narrativas: <strong>+15 párrafos</strong></div>
+            <div class="summary-item">Formato documento: <strong>Markdown + LaTeX</strong></div>
+            <div class="summary-item">Compatibilidad: <strong>Pandoc / PDF</strong></div>
+        </div>
+
+        <div class="next-steps">
+            <h2>🚀 Próximos Pasos</h2>
+            <ol>
+                <li><strong>Verificar figuras:</strong> Abre PAPER_DRAFT_STRUCTURE.md en VS Code > Preview</li>
+                <li><strong>Compilar a PDF:</strong> Instala Pandoc, ejecuta compilación</li>
+                <li><strong>Agregar referencias:</strong> Crea REFERENCIAS_NECROPOLITICA_2026.bib (45-60 min)</li>
+                <li><strong>Compilación final:</strong> Con bibliografía integrada</li>
+                <li><strong>QA:</strong> Verifica que las 5 figuras se rendericen en PDF</li>
+            </ol>
+        </div>
+
+        <div class="footer">
+            <p>Proyecto: PROJ_Necropolitica_Migracion_2026</p>
+            <p>Generado automáticamente por Copilot el 10 de enero de 2026, 23:20 UTC</p>
+            <p>Archivo: VERIFICACION_FIGURAS.html</p>
+        </div>
+    </div>
+</body>
+
+</html>

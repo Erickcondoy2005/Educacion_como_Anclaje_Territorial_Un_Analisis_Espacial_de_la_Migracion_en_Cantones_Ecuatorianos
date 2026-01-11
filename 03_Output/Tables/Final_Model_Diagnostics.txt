@@ -1,0 +1,17 @@
+DIAGNÓSTICOS DEL MODELO FINAL
+================================================================================
+
+Moran I de Residuos: -0.132273
+E[I]: -0.015152
+p-value: 0.230259
+
+✅ MODELO VÁLIDO: Residuos son espacialmente independientes (estructura capturada)
+
+================================================================================
+IMPACTOS ESPACIALES
+================================================================================
+
+Efecto Directo (Educación): -0.011253
+Efecto Indirecto (Spillover): -0.021059
+Efecto Total: -0.032312
+Ratio Indirecto/Directo: 187.13%

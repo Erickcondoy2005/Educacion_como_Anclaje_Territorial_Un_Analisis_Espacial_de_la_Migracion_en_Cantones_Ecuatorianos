@@ -1,0 +1,303 @@
+================================================================================
+PRÓXIMAS ACCIONES - COMANDOS LISTOS PARA COPIAR Y PEGAR
+================================================================================
+
+Fecha: 10 de enero de 2026, 23:30 UTC
+Estado: Proyecto 85% completado, listo para Fase Final
+
+================================================================================
+OPCIÓN 1: VERIFICAR FIGURAS (AHORA, 30 segundos)
+================================================================================
+
+Para ver un resumen visual bonito de las 5 figuras integradas:
+
+1. EN WINDOWS EXPLORER:
+   └─ Navega a: D:\...\PROJ_Necropolitica_Migracion_2026
+   └─ Busca: VERIFICACION_FIGURAS.html
+   └─ Doble clic para abrir en navegador
+
+2. EN NAVEGADOR (Chrome, Firefox, Edge):
+   └─ Verás: Tabla visual de las 5 figuras
+   └─ Información: Ubicación en paper, tamaño, descripción
+   └─ Estado: Todos marcados como ✅ Insertado
+
+TIEMPO: 30 segundos
+
+
+================================================================================
+OPCIÓN 2: VER PAPER CON FIGURAS (AHORA, 1 minuto)
+================================================================================
+
+Para ver el paper en formato preview (sin compilar a PDF):
+
+1. ABRE VS CODE
+   └─ File > Open Folder
+   └─ Selecciona: PROJ_Necropolitica_Migracion_2026
+
+2. ABRE EL PAPER
+   └─ Explorer > 04_Outputs > PAPER_DRAFT_STRUCTURE.md
+   └─ Doble clic para abrir el archivo
+
+3. ACTIVA PREVIEW
+   └─ Esquina superior derecha, busca icono de ojo
+   └─ O presiona: Ctrl+Shift+V
+   └─ Se divide la pantalla: Código a la izquierda, Preview a la derecha
+
+4. VERIFICA LAS FIGURAS
+   └─ Scroll por el documento
+   └─ Verás las 5 figuras renderizadas en vivo
+   └─ Busca: "#### Figura 1", "#### Figura 2", etc.
+
+TIEMPO: ~1-2 minutos para revisar todo
+
+
+================================================================================
+OPCIÓN 3: INSTALAR PANDOC Y COMPILAR A PDF (Próximo paso)
+================================================================================
+
+Si deseas compilar a PDF (recomendado):
+
+PASO 1: INSTALAR PANDOC (Si no lo tienes)
+──────────────────────────────────────────
+
+En Windows PowerShell (como Admin):
+
+    choco install pandoc miktex
+
+Espera ~5-10 minutos (MiKTeX es grande, ~1.5 GB)
+
+Si NO tienes Chocolatey instalado primero:
+    Set-ExecutionPolicy Bypass -Scope Process -Force
+    iex ((New-Object System.Net.ServicePointManager).ServerCertificateValidationCallback={$true};
+    [System.Net.ServicePointManager]::SecurityProtocol = 3072;
+    iex ((New-Object Net.WebClient).DownloadString('https://chocolatey.org/install.ps1')))
+
+PASO 2: COMPILAR PAPER A PDF
+────────────────────────────
+
+Abre PowerShell en la carpeta del proyecto:
+
+    cd D:\01_Capital_Workstation\04_Ventures\01_Academic\PROJ_Necropolitica_Migracion_2026
+
+Ejecuta:
+
+    pandoc "04_Outputs/PAPER_DRAFT_STRUCTURE.md" `
+      --pdf-engine=pdflatex `
+      -V geometry:margin=1in `
+      -o "04_Outputs/PAPER_NECROPOLITICA_2026.pdf"
+
+Espera ~5-15 segundos
+
+RESULTADO:
+    ✅ 04_Outputs/PAPER_NECROPOLITICA_2026.pdf
+    └─ Tamaño: ~3-5 MB
+    └─ Contiene: 5 figuras renderizadas
+
+VERIFICAR:
+    └─ Abre el PDF
+    └─ Verifica que las 5 figuras aparezcan
+    └─ Comprueba que el texto está legible
+    └─ Valida que las ecuaciones LaTeX se muestren
+
+TIEMPO: ~10 minutos instalación + 30 segundos compilación
+
+
+================================================================================
+OPCIÓN 4: CREAR REFERENCIAS BIBLIOGRÁFICAS (Próxima sesión, ~45-60 min)
+================================================================================
+
+Cuando estés listo para agregar referencias:
+
+PASO 1: CREAR ARCHIVO BIB
+─────────────────────────
+
+En la carpeta raíz del proyecto, crea:
+    REFERENCIAS_NECROPOLITICA_2026.bib
+
+Formato básico (copiar y adaptar):
+
+    @article{Anselin1988,
+      author = {Anselin, Luc},
+      title = {Spatial Econometrics: Methods and Models},
+      publisher = {Kluwer Academic Publishers},
+      year = {1988}
+    }
+
+    @article{LeSage2009,
+      author = {LeSage, James P. and Pace, Robert Kelley},
+      title = {Introduction to Spatial Econometrics},
+      publisher = {CRC Press},
+      year = {2009}
+    }
+
+    @article{Glaeser2001,
+      author = {Glaeser, Edward L. and Mar\'e, David C.},
+      title = {Cities and Skills},
+      journal = {Journal of Labor Economics},
+      volume = {19},
+      number = {2},
+      pages = {316--342},
+      year = {2001}
+    }
+
+    % ... agregar 12-17 referencias más
+
+REFERENCIA PARA PLANTILLA:
+    └─ Ver archivo: GUIA_BIBLIOGRAFIA_REFERENCIAS.txt (ya existe en carpeta)
+    └─ Contiene: Estructura, ejemplos, formatos
+
+PASO 2: INTEGRAR EN PAPER
+─────────────────────────
+
+En PAPER_DRAFT_STRUCTURE.md, al inicio agregar:
+
+    ---
+    bibliography: REFERENCIAS_NECROPOLITICA_2026.bib
+    csl: apa.csl
+    ---
+
+En el texto, cita usando: [@Anselin1988], [@LeSage2009], etc.
+
+Al final del paper, Pandoc genera automáticamente sección "References"
+
+PASO 3: COMPILAR CON REFERENCIAS
+─────────────────────────────────
+
+    pandoc "04_Outputs/PAPER_DRAFT_STRUCTURE.md" `
+      --pdf-engine=pdflatex `
+      --bibliography="REFERENCIAS_NECROPOLITICA_2026.bib" `
+      --csl="apa.csl" `
+      -V geometry:margin=1in `
+      -o "04_Outputs/PAPER_FINAL_NECROPOLITICA_2026.pdf"
+
+RESULTADO:
+    ✅ Paper final con referencias automáticas
+    ✅ Referencias al pie se actualizan solas
+    ✅ Listo para enviar a revista académica
+
+TIEMPO: ~45-60 min (referencias) + ~30 seg (compilación)
+
+
+================================================================================
+OPCIÓN 5: VERIFICACIÓN RÁPIDA (CHECKLIST)
+================================================================================
+
+Antes de dar por completado el día:
+
+[ ] VERIFICAR FIGURAS EXISTEN:
+    └─ Abre: 03_Output/Figures/
+    └─ Confirma que existen:
+        - Map_Model_Validation.png
+        - Map_Digital_Paradox.png
+        - Forest_Plot.png
+        - Digital_Paradox.png
+        - Effects_Decomposition.png
+
+[ ] VERIFICAR PAPER TIENE CONTENIDO:
+    └─ Abre: 04_Outputs/PAPER_DRAFT_STRUCTURE.md
+    └─ Busca: "#### Figura 1"
+    └─ Busca: "#### Figura 2"
+    └─ Busca: "#### Figura 3"
+    └─ Busca: "#### Figura 4"
+    └─ Busca: "#### Figura 5"
+    └─ Resultado: 5 secciones encontradas
+
+[ ] VERIFICAR PREVISUALIZACION:
+    └─ Abre PAPER_DRAFT_STRUCTURE.md en VS Code
+    └─ Presiona Ctrl+Shift+V (Preview)
+    └─ Scroll hasta ver las 5 figuras
+    └─ Confirma que se ven correctamente
+
+[ ] LEER RESUMEN CREADO:
+    └─ Abre: STATUS_FINAL_PROYECTO_HITO_5FIGURAS.txt
+    └─ Lee: Qué se completó hoy
+    └─ Confirma: 85% de proyecto completado
+
+TIEMPO: ~5 minutos
+
+
+================================================================================
+TIMELINE RECOMENDADO
+================================================================================
+
+HOY (Si quieres terminar esta noche):
+  19:30 - 23:30: ✅ COMPLETADO
+    └─ Scripts, mapas, integración de figuras
+
+  23:30 - 00:15: Opción 1-2 (Verificar figuras, ~15-20 min)
+  00:15 - 00:45: Opción 4 (Referencias, ~30 min)
+  00:45 - 01:00: Opción 3 (Compilación PDF, ~15 min)
+
+  RESULTADO: Paper final listo para envío
+
+MAÑANA (Si prefieres descansa y continua fresco):
+  09:00 - 10:00: Opción 4 (Referencias)
+  10:00 - 10:30: Opción 3 (Compilación)
+  10:30 - 11:00: Opción 5 (Verificación final)
+
+  RESULTADO: Paper final listo antes del mediodía
+
+Ambas opciones son viables. Elige según tu energía. 
+
+
+================================================================================
+ATAJOS ÚTILES
+================================================================================
+
+Para copiar y pegar rápidamente:
+
+COMPILACIÓN BÁSICA (Sin referencias):
+─────────────────────────────────────
+pandoc "04_Outputs/PAPER_DRAFT_STRUCTURE.md" --pdf-engine=pdflatex -V geometry:margin=1in -o "04_Outputs/PAPER_NECROPOLITICA_2026.pdf"
+
+COMPILACIÓN FINAL (Con referencias):
+────────────────────────────────────
+pandoc "04_Outputs/PAPER_DRAFT_STRUCTURE.md" --pdf-engine=pdflatex --bibliography="REFERENCIAS_NECROPOLITICA_2026.bib" --csl="apa.csl" -V geometry:margin=1in -o "04_Outputs/PAPER_FINAL_NECROPOLITICA_2026.pdf"
+
+CHEQUEAR ARCHIVO:
+─────────────────
+dir "04_Outputs\PAPER*.pdf" | Format-Table Name, Length, LastWriteTime
+
+BORRAR ARCHIVOS TEMPORALES:
+──────────────────────────
+rm "04_Outputs\PAPER_NECROPOLITICA_2026.pdf" -ErrorAction SilentlyContinue
+
+
+================================================================================
+NOTAS FINALES
+================================================================================
+
+✅ TODO está listo para las próximas fases
+✅ No necesitas hacer nada hoy si estás cansado
+✅ Mañana en 2 horas tienes paper final
+✅ Los scripts y figuras están probados y validados
+✅ Solo falta: Referencias + Compilación (automático)
+
+🎉 Excelente progreso hoy. Bien merecido descanso.
+
+Cuando estés listo, simplemente sigue las opciones anteriores.
+
+================================================================================
+CONTACTO / SOPORTE
+================================================================================
+
+Si algo no funciona:
+
+1. Lee STATUS_FINAL_PROYECTO_HITO_5FIGURAS.txt (contexto completo)
+2. Abre VERIFICACION_FIGURAS.html (verifica estado visual)
+3. Lee CONFIRMACION_INTEGRACION_FIGURAS.txt (detalles técnicos)
+4. Si error en PDF: Verifica Pandoc instalado (choco list | findstr pandoc)
+5. Si error en figuras: Verifica rutas relativas en paper
+
+RECOMENDADO:
+  └─ NO edites Scripts (están probados)
+  └─ SÍ edita Paper.md (puedes cambiar texto, agregar referencias)
+  └─ SÍ puedes compilar a PDF cuantas veces quieras
+
+================================================================================
+FIN DE PRÓXIMAS ACCIONES
+================================================================================
+
+Listo. Documentación completada. 
+
+Elige tu próxima opción y adelante. 🚀

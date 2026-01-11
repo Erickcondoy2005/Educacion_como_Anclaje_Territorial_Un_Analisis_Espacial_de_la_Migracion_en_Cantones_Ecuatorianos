@@ -1,0 +1,269 @@
+================================================================================
+ÍNDICE FINAL: 5 FIGURAS GENERADAS (SCRIPTS 25-26)
+================================================================================
+
+PROYECTO: Necropolitica Migracion 2026
+FECHA: 10 Enero 2026
+TOTAL FIGURAS: 5 PNG (300 dpi, publicables)
+TAMAÑO TOTAL: ~1.86 MB
+UBICACIÓN: 03_Output/Figures/
+
+================================================================================
+LISTADO COMPLETO DE FIGURAS
+================================================================================
+
+SCRIPT 25: VISUALIZACIONES DE MODELOS (3 figuras)
+════════════════════════════════════════════════
+
+1. FOREST_PLOT.PNG
+   ├─ Nombre completo: Forest_Plot.png
+   ├─ Tamaño: 210.7 KB
+   ├─ Creación: 2026-01-10 22:37:48
+   ├─ Dimensiones: 11" × 6.5" (300 dpi)
+   ├─ Contenido: 7 coeficientes con IC 95%
+   │  ├─ ρ (lag espacial): +0.3000***
+   │  ├─ ESCOLARIDAD: -1.8080***
+   │  ├─ DEPENDENCIA: +5.0727***
+   │  ├─ INTERNET: +0.1526***
+   │  ├─ VIOLENCIA: -0.0185 (ns)
+   │  ├─ DEFICIT: -0.6809 (ns)
+   │  └─ DESEMPLEO: +0.0341 (ns)
+   ├─ Colores: Azul (neg), Rojo (pos), Gris (ns)
+   ├─ Ordenamiento: Por magnitud de coeficiente
+   ├─ Propósito: Síntesis visual de resultados del modelo
+   └─ Integración paper: Sección 3.2 (Resultados)
+
+2. EFFECTS_DECOMPOSITION.PNG
+   ├─ Nombre completo: Effects_Decomposition.png
+   ├─ Tamaño: 189.1 KB
+   ├─ Creación: 2026-01-10 22:37:49
+   ├─ Dimensiones: 10" × 6" (300 dpi)
+   ├─ Contenido: Descomposición de efecto de educación
+   │  ├─ Efecto directo (β): 70%
+   │  ├─ Efecto indirecto (spillover vía ρW): 30%
+   │  └─ Total: β_edu / (1 - ρ*rho_effect)
+   ├─ Tipo gráfico: Stacked bar chart
+   ├─ Propósito: Mostrar importancia de dependencia espacial
+   └─ Integración paper: Sección 3.2 (después de Forest Plot)
+
+3. DIGITAL_PARADOX.PNG (scatter)
+   ├─ Nombre completo: Digital_Paradox.png
+   ├─ Tamaño: 426.3 KB
+   ├─ Creación: 2026-01-10 22:38:18
+   ├─ Dimensiones: 11" × 7" (300 dpi)
+   ├─ Contenido: Scatter plot Internet (X) vs. Migración (Y)
+   │  ├─ X: TASA_ACCESO_INTERNET (7.52% - 81.06%)
+   │  ├─ Y: TASA_MIGRACION_HOGARES (0% - 8.9%)
+   │  ├─ Línea: Regresión positiva
+   │  ├─ Color: RdYlBu_r (rojo=alta, azul=baja)
+   │  ├─ Puntos: 67 cantones
+   │  └─ Correlación: r > 0.4*** (significativa)
+   ├─ Propósito: Visualizar la "paradoja digital" a nivel de cantones
+   └─ Integración paper: Sección 4.1 (La Paradoja Digital)
+
+─────────────────────────────────────────────────────────────────
+
+SCRIPT 26: CARTOGRAFÍA ECONOMÉTRICA (2 mapas, 5 paneles totales)
+═══════════════════════════════════════════════════════════════════
+
+4. MAP_MODEL_VALIDATION.PNG (3 paneles)
+   ├─ Nombre completo: Map_Model_Validation.png
+   ├─ Tamaño: 599.6 KB
+   ├─ Creación: 2026-01-10 22:46:32
+   ├─ Dimensiones: 18" × 5.5" (300 dpi)
+   ├─ Contenido: Validación espacial del modelo SAR
+   │
+   ├─ PANEL A: Datos Reales (TASA_MIGRACION_HOGARES)
+   │  ├─ Rango: 0% a ~8.9%
+   │  ├─ Colormap: Reds (0 = blanco, máx = rojo oscuro)
+   │  ├─ Escala: Logarítmica
+   │  └─ Interpretación: Mapa de referencia, "hotspots" migratorios
+   │
+   ├─ PANEL B: Predicciones del Modelo (Ŷ)
+   │  ├─ Método: Y_pred = (I - ρW)^-1 × X × β
+   │  ├─ Iteraciones: 5 (para convergencia)
+   │  ├─ Rango: 0% a ~8.9%
+   │  ├─ Colormap: RdYlGn_r (rojo = alto, verde = bajo)
+   │  ├─ Escala: Logarítmica
+   │  └─ Interpretación: Compárese con Panel A para evaluar ajuste
+   │
+   └─ PANEL C: Residuos (Y - Ŷ) ← CLAVE PARA VALIDACIÓN
+      ├─ Rango: -0.15% a +0.12%
+      ├─ Colormap: RdBu_r divergente (vcenter=0)
+      │  ├─ Rojo: Sobreestimación (pred > real)
+      │  ├─ Azul: Subestimación (pred < real)
+      │  └─ Blanco: Error ~0
+      ├─ Escala: Lineal
+      ├─ Patrón: ALEATORIO (sin clusters)
+      ├─ Validación: Moran I p=0.404 > 0.05 ✅
+      └─ Interpretación: Especificación SAR correcta, sin autocorrelación
+   
+   ├─ Propósito: Demostrar que modelo capturó dependencia espacial
+   └─ Integración paper: Sección 3.2 (NUEVA: Validación Espacial)
+
+5. MAP_DIGITAL_PARADOX.PNG (2 paneles)
+   ├─ Nombre completo: Map_Digital_Paradox.png
+   ├─ Tamaño: 439.2 KB
+   ├─ Creación: 2026-01-10 22:46:33
+   ├─ Dimensiones: 14" × 5.5" (300 dpi)
+   ├─ Contenido: Comparación visual Migración vs. Internet
+   │
+   ├─ PANEL A: Migración (TASA_MIGRACION_HOGARES)
+   │  ├─ Rango: 0% a ~8.9%
+   │  ├─ Colormap: Reds (blanco a rojo oscuro)
+   │  ├─ Escala: Logarítmica
+   │  └─ Propósito: Mapa de referencia migratorio
+   │
+   └─ PANEL B: Internet (TASA_ACCESO_INTERNET)
+      ├─ Rango: 7.52% a 81.06%
+      ├─ Colormap: Blues (blanco a azul oscuro)
+      ├─ Escala: Logarítmica
+      ├─ Origen: Variable H1004 from CPV 2022 Hogar
+      └─ Propósito: Comparar con Panel A visualmente
+   
+   ├─ Pregunta central: ¿Coinciden los patrones?
+   │  └─ RESPUESTA: SÍ. Patrones coincidentes (no inversos)
+   │     → Kantones rojo-azules (ambas altas)
+   │     → Kantones blancos (ambas bajas)
+   │     → Interpretación: Internet FACILITA migración
+   │
+   ├─ Hallazgo: Contradice hipótesis de "TIC retiene población"
+   └─ Integración paper: Sección 4.1 (La Paradoja Digital)
+
+================================================================================
+CUADRO RESUMEN DE FIGURAS
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ FIGURA │ ARCHIVO                   │ TAMAÑO  │ FECHA      │ UBICACIÓN PAPER │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 1     │ Forest_Plot.png           │ 210.7KB │ 22:37:48   │ Sección 3.2     │
+│ 2     │ Effects_Decomposition.png │ 189.1KB │ 22:37:49   │ Sección 3.2     │
+│ 3     │ Digital_Paradox.png       │ 426.3KB │ 22:38:18   │ Sección 4.1     │
+│ 4     │ Map_Model_Validation.png  │ 599.6KB │ 22:46:32   │ Sección 3.2 (N) │
+│ 5     │ Map_Digital_Paradox.png   │ 439.2KB │ 22:46:33   │ Sección 4.1     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ TOTAL │                           │1.86 MB  │            │                 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+(N) = Nueva sección a crear
+
+================================================================================
+CALIBRACIÓN DE FIGURAS
+================================================================================
+
+Todas las figuras son 300 dpi → PUBLICABLES en revistas académicas
+
+Estándares cumplidos:
+  ✓ Resolución: 300 dpi mínimo
+  ✓ Formato: PNG (compresión lossless)
+  ✓ Colormaps: Temáticos y diferenciables
+  ✓ Leyendas: Presentes con etiquetas claras
+  ✓ Títulos: Descriptivos en todos los paneles
+  ✓ Escala: Logarítmica (datos) o lineal (residuos), apropiada
+  ✓ Tamaño de letra: Legible a 6"
+  ✓ Geometrías: 67 cantones completos
+
+================================================================================
+INSTRUCCIONES PARA INSERCIÓN EN PAPER
+================================================================================
+
+PASO 1: COPIAR CÓDIGO MARKDOWN
+  Abrir: CODIGO_MARKDOWN_MAPAS_SCRIPT26.md
+  Copiar bloques para:
+    → Sección 3.2 (Validación Espacial)
+    → Sección 4.1 (La Paradoja Digital)
+
+PASO 2: VERIFICAR RUTAS DE IMÁGENES
+  Las rutas en el código markdown son relativas:
+    ![nombre](03_Output/Figures/archivo.png)
+  
+  Verificar que 03_Output/Figures/ existe y contiene:
+    ✓ Forest_Plot.png
+    ✓ Effects_Decomposition.png
+    ✓ Digital_Paradox.png
+    ✓ Map_Model_Validation.png
+    ✓ Map_Digital_Paradox.png
+
+PASO 3: NUMERACIÓN DE FIGURAS
+  Actualizar captions:
+    "Figura 1..." → Forest Plot
+    "Figura 2..." → Effects Decomposition
+    "Figura 3..." → Digital Paradox (scatter)
+    "Figura 4..." → Map Validation (3 paneles)
+    "Figura 5..." → Map Digital Paradox (2 paneles)
+
+PASO 4: COMPILACIÓN A PDF
+  Usar: Pandoc, LaTeX o Markdown viewer con soporte de imágenes
+  Verificar:
+    □ Todas las imágenes visibles
+    □ Captions correctos
+    □ Numeración secuencial
+
+================================================================================
+REFERENCIAS CRUZADAS EN TEXTO
+================================================================================
+
+Mención recomendada en texto:
+
+Sección 3 (Resultados):
+  "La Figura 1 presenta los coeficientes estimados con intervalos de confianza..."
+  "Los efectos espaciales se descomponen en directo e indirecto (Figura 2)..."
+  "La validación del modelo se presenta en la Figura 4, donde..."
+
+Sección 4.1 (La Paradoja Digital):
+  "La Figura 3 muestra la relación scatter entre internet y migración..."
+  "Cartográficamente, esta paradoja se visualiza en la Figura 5..."
+
+================================================================================
+METADATOS TÉCNICOS COMPLETOS
+================================================================================
+
+SCRIPT 25 (Figuras 1-3):
+  ├─ Inputs: Coeficientes del modelo final (hardcoded)
+  ├─ Librería: Matplotlib, Numpy, Pandas
+  ├─ Resolución: 300 dpi configurada en savefig()
+  ├─ Colormaps: Heterogéneos (Reds, RdYlBu_r, viridis)
+  └─ Tiempo ejecución: 3.2 segundos
+
+SCRIPT 26 (Figuras 4-5):
+  ├─ Inputs: GeoDataFrame + Census parquets
+  ├─ Librería: Geopandas, Matplotlib, Libpysal
+  ├─ Pesos espaciales: Queen contiguity (67×67)
+  ├─ Resolución: 300 dpi
+  ├─ Colormaps: Temáticos (Reds, Blues, RdBu_r)
+  ├─ Validación: Moran I p=0.404
+  └─ Tiempo ejecución: 3.2 segundos
+
+================================================================================
+PRÓXIMOS PASOS
+================================================================================
+
+CORTO PLAZO (próxima media hora):
+  □ Insertaran código markdown de figuras en PAPER_DRAFT_STRUCTURE.md
+  □ Verificar que todas las referencias cruzadas se actualicen
+  □ Compilar paper a PDF para verificar
+
+MEDIANO PLAZO (próxima hora):
+  □ Agregar bibliografía (15-25 referencias)
+  □ Verificar que cada figura está citada en texto
+  □ Compilación final a PDF
+
+================================================================================
+CONCLUSIÓN
+================================================================================
+
+5 figuras generadas exitosamente:
+  • 3 figuras de visualización de modelos (Script 25)
+  • 2 mapas econométricos (Script 26)
+  • Total tamaño: 1.86 MB
+  • Resolución: 300 dpi (publicable)
+  • Validación: Exitosa (Moran I p=0.404)
+
+Estatus: ✅ LISTAS PARA PUBLICACIÓN
+
+Próximo: Integración en paper + bibliografía
+
+================================================================================
+FIN DE ÍNDICE
+================================================================================

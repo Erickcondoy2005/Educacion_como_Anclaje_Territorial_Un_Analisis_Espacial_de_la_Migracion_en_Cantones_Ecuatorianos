@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{Modelo Final: OLS + Lag Espacial (7 variables)}
+\label{tab:modelo_final_7var}
+\begin{tabular}{lrrrr}
+\hline
+Variable & Coef. & Err. Est. & t-stat & p-valor \\
+\hline
+$\rho$ (Lag Espacial) & 0.299998*** & 0.082850 & 3.621 & 0.0006 \\
+Años Escolaridad & -1.808008*** & 0.215025 & -8.408 & 0.0000 \\
+Violencia (×1000) & -0.018508 & 0.125138 & -0.148 & 0.8829 \\
+Déficit Vivienda & -0.680853 & 2.786514 & -0.244 & 0.8078 \\
+Desempleo (PEA) & 0.034114 & 0.040745 & 0.837 & 0.4058 \\
+Tasa Dependencia & 5.072676*** & 1.231672 & 4.119 & 0.0001 \\
+Acceso Internet (%) & 0.152581*** & 0.021563 & 7.076 & 0.0000 \\
+\hline
+\multicolumn{5}{l}{$N = 67$, $R^2 = 0.8934$, AIC = 264.42$, Moran $I_{resid} = 0.0663$ ($p=0.404$)} \\
+\hline
+\end{tabular}
+\end{table}

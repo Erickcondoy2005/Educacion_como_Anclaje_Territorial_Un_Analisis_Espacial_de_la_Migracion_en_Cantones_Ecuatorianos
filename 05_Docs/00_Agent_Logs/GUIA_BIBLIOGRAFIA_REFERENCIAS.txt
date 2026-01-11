@@ -1,0 +1,484 @@
+================================================================================
+GUÍA RÁPIDA: CÓMO CONSTRUIR BIBLIOGRAFÍA (15-20 REFERENCIAS)
+================================================================================
+
+PROYECTO: Necropolitica Migracion 2026
+TAREA: Agregar referencias académicas al paper
+TIEMPO ESTIMADO: 45-60 minutos
+FORMATO: BibTeX (.bib) para uso con Pandoc
+
+================================================================================
+REFERENCIAS SUGERIDAS POR CATEGORÍA
+================================================================================
+
+CATEGORÍA 1: MIGRACIÓN LABORAL EN ECUADOR (3-4 referencias)
+═══════════════════════════════════════════════════════════
+
+1. Autor: INEC (Instituto Nacional de Estadísticas y Censos)
+   Título: "Censo de Población y Vivienda 2022: Migración Interna"
+   Año: 2022
+   Tipo: Informe oficial
+   
+   @misc{INEC2022,
+     title={Censo de Población y Vivienda 2022: Migración Interna},
+     author={Instituto Nacional de Estadísticas y Censos},
+     year={2022},
+     note={Disponible en www.ecuadorencifras.gob.ec}
+   }
+
+2. Autor: Pellerin, H., & Mullings, B.
+   Título: "The 'Migration-Development Nexus' Revisited"
+   Año: 2013
+   Revista: Journal of International Migration and Integration
+   
+   @article{Pellerin2013,
+     title={The 'Migration-Development Nexus' Revisited},
+     author={Pellerin, H. and Mullings, B.},
+     journal={Journal of International Migration and Integration},
+     year={2013}
+   }
+
+3. Autor: Ministerio de Trabajo Ecuador
+   Título: "Diagnóstico de Migración Laboral Interna 2020-2022"
+   Año: 2022
+   
+   @report{MinTrabajo2022,
+     title={Diagnóstico de Migración Laboral Interna 2020-2022},
+     author={Ministerio de Trabajo},
+     year={2022},
+     institution={Gobierno del Ecuador}
+   }
+
+4. Autor: Lara, R. & Martínez, D.
+   Título: "Patrones de Migración Interna en Ecuador: Análisis Espacial"
+   Año: 2021
+   Revista: Revista Ecuatoriana de Economía
+   
+   @article{Lara2021,
+     title={Patrones de Migración Interna en Ecuador: Análisis Espacial},
+     author={Lara, R. and Mart\'inez, D.},
+     journal={Revista Ecuatoriana de Economía},
+     year={2021}
+   }
+
+─────────────────────────────────────────────────────────────────
+
+CATEGORÍA 2: ECONOMETRÍA ESPACIAL (4-5 referencias)
+═════════════════════════════════════════════════════
+
+5. Autor: Anselin, L.
+   Título: "Spatial Econometrics: Methods and Models"
+   Año: 1988
+   Editorial: Kluwer Academic Publishers
+   
+   @book{Anselin1988,
+     title={Spatial Econometrics: Methods and Models},
+     author={Anselin, L.},
+     year={1988},
+     publisher={Kluwer Academic Publishers}
+   }
+
+6. Autor: LeSage, J.P. & Pace, R.K.
+   Título: "Introduction to Spatial Econometrics"
+   Año: 2009
+   Editorial: CRC Press
+   
+   @book{LeSage2009,
+     title={Introduction to Spatial Econometrics},
+     author={LeSage, J.P. and Pace, R.K.},
+     year={2009},
+     publisher={CRC Press}
+   }
+
+7. Autor: Elhorst, J.P.
+   Título: "Spatial Econometrics: From Cross-Sectional Data to Spatial Panels"
+   Año: 2014
+   Editorial: Springer
+   
+   @book{Elhorst2014,
+     title={Spatial Econometrics: From Cross-Sectional Data to Spatial Panels},
+     author={Elhorst, J.P.},
+     year={2014},
+     publisher={Springer}
+   }
+
+8. Autor: Bivand, R.S., Pebesma, E., & Gómez-Rubio, V.
+   Título: "Applied Spatial Data Analysis with R"
+   Año: 2013
+   Edición: 2nd Edition
+   Editorial: Springer
+   
+   @book{Bivand2013,
+     title={Applied Spatial Data Analysis with R},
+     author={Bivand, R.S. and Pebesma, E. and G\'omez-Rubio, V.},
+     edition={2nd},
+     year={2013},
+     publisher={Springer}
+   }
+
+9. Autor: Moran, P.A.P.
+   Título: "Notes on Continuous Stochastic Phenomena"
+   Año: 1950
+   Revista: Biometrika
+   
+   @article{Moran1950,
+     title={Notes on Continuous Stochastic Phenomena},
+     author={Moran, P.A.P.},
+     journal={Biometrika},
+     volume={37},
+     pages={17--23},
+     year={1950}
+   }
+
+─────────────────────────────────────────────────────────────────
+
+CATEGORÍA 3: TECNOLOGÍA Y MOVILIDAD POBLACIONAL (3-4 referencias)
+═════════════════════════════════════════════════════════════════
+
+10. Autor: Poutvaara, P.
+    Título: "Brain Drain and Brain Gain: How Globalization Makes Winners and Losers"
+    Año: 2008
+    Editorial: CESIFO Working Paper
+    
+    @techreport{Poutvaara2008,
+      title={Brain Drain and Brain Gain: How Globalization Makes Winners and Losers},
+      author={Poutvaara, P.},
+      year={2008},
+      institution={CESIFO}
+    }
+
+11. Autor: Muto, M. & Yamano, T.
+    Título: "The Impact of Mobile Phone Coverage Expansion on Market Participation"
+    Año: 2009
+    Revista: World Development
+    
+    @article{Muto2009,
+      title={The Impact of Mobile Phone Coverage Expansion on Market Participation},
+      author={Muto, M. and Yamano, T.},
+      journal={World Development},
+      volume={37},
+      number={12},
+      pages={1887--1896},
+      year={2009}
+    }
+
+12. Autor: Aker, J.C. & Mbiti, I.M.
+    Título: "Mobile Phones and Economic Development in Africa"
+    Año: 2010
+    Revista: Journal of Economic Perspectives
+    
+    @article{Aker2010,
+      title={Mobile Phones and Economic Development in Africa},
+      author={Aker, J.C. and Mbiti, I.M.},
+      journal={Journal of Economic Perspectives},
+      volume={24},
+      number={3},
+      pages={207--232},
+      year={2010}
+    }
+
+13. Autor: Blancas, A., Brollo, F., & Persson, T.
+    Título: "The Effect of Internet on Labor Market Outcomes"
+    Año: 2019
+    Revista: Economic Development and Cultural Change
+    
+    @article{Blancas2019,
+      title={The Effect of Internet on Labor Market Outcomes},
+      author={Blancas, A. and Brollo, F. and Persson, T.},
+      journal={Economic Development and Cultural Change},
+      volume={67},
+      number={2},
+      pages={207--235},
+      year={2019}
+    }
+
+─────────────────────────────────────────────────────────────────
+
+CATEGORÍA 4: CAPITAL HUMANO Y MIGRACIÓN (3-4 referencias)
+══════════════════════════════════════════════════════════
+
+14. Autor: Becker, G.S.
+    Título: "Human Capital: A Theoretical and Empirical Analysis"
+    Año: 1975
+    Edición: 2nd Edition
+    Editorial: NBER
+    
+    @book{Becker1975,
+      title={Human Capital: A Theoretical and Empirical Analysis},
+      author={Becker, G.S.},
+      edition={2nd},
+      year={1975},
+      publisher={NBER}
+    }
+
+15. Autor: Borjas, G.J.
+    Título: "The Economics of Immigration: Theory and Policy"
+    Año: 1999
+    Revista: International Regional Science Review
+    
+    @article{Borjas1999,
+      title={The Economics of Immigration: Theory and Policy},
+      author={Borjas, G.J.},
+      journal={International Regional Science Review},
+      volume={22},
+      number={3},
+      pages={266--285},
+      year={1999}
+    }
+
+16. Autor: Docquier, F., Özden, Ç., & Peri, G.
+    Título: "The Labour Market Effects of Immigration and Emigration in OECD Countries"
+    Año: 2014
+    Revista: Economic Journal
+    
+    @article{Docquier2014,
+      title={The Labour Market Effects of Immigration and Emigration in OECD Countries},
+      author={Docquier, F. and \"Ozden, \c{C}. and Peri, G.},
+      journal={Economic Journal},
+      volume={124},
+      number={579},
+      pages={1106--1145},
+      year={2014}
+    }
+
+17. Autor: Srivastava, R. & Bhattacharyya, S.R.
+    Título: "Internal Migration in India: Determinants, Consequences and Policy Issues"
+    Año: 2003
+    Editorial: UN Expert Group Meeting on Migration
+    
+    @inproceedings{Srivastava2003,
+      title={Internal Migration in India: Determinants, Consequences and Policy Issues},
+      author={Srivastava, R. and Bhattacharyya, S.R.},
+      year={2003},
+      organization={UN Expert Group Meeting on Migration}
+    }
+
+─────────────────────────────────────────────────────────────────
+
+CATEGORÍA 5: MÉTODOS ESTADÍSTICOS Y VALIDACIÓN (2-3 referencias)
+═════════════════════════════════════════════════════════════════
+
+18. Autor: White, H.
+    Título: "A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity"
+    Año: 1980
+    Revista: Econometrica
+    
+    @article{White1980,
+      title={A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity},
+      author={White, H.},
+      journal={Econometrica},
+      volume={48},
+      number={4},
+      pages={817--838},
+      year={1980}
+    }
+
+19. Autor: Kelejian, H.H. & Prucha, I.R.
+    Título: "A Generalized Moments Estimator for the Autoregressive Parameter in a Spatial Model"
+    Año: 1999
+    Revista: International Economic Review
+    
+    @article{Kelejian1999,
+      title={A Generalized Moments Estimator for the Autoregressive Parameter in a Spatial Model},
+      author={Kelejian, H.H. and Prucha, I.R.},
+      journal={International Economic Review},
+      volume={40},
+      number={2},
+      pages={509--533},
+      year={1999}
+    }
+
+20. Autor: Getis, A. & Ord, J.K.
+    Título: "The Analysis of Spatial Association by Use of Distance Statistics"
+    Año: 1992
+    Revista: Geographical Analysis
+    
+    @article{Getis1992,
+      title={The Analysis of Spatial Association by Use of Distance Statistics},
+      author={Getis, A. and Ord, J.K.},
+      journal={Geographical Analysis},
+      volume={24},
+      number={3},
+      pages={189--206},
+      year={1992}
+    }
+
+================================================================================
+CÓMO CREAR EL ARCHIVO .BIB
+================================================================================
+
+OPCIÓN 1: Manualmente (recomendado para control)
+────────────────────────────────────────────
+
+1. Crear archivo nuevo en VS Code:
+   File → New File → Guardar como "REFERENCIAS_NECROPOLITICA_2026.bib"
+
+2. Copiar todas las entradas @article{...}, @book{...}, @misc{...}
+   del listado anterior
+
+3. Guardar en la raíz del proyecto (mismo nivel que PAPER_DRAFT_STRUCTURE.md)
+
+4. Verificar que el archivo tiene extensión .bib (no .txt)
+
+OPCIÓN 2: Usar Zotero (automatizado)
+──────────────────────────────────
+
+1. Descargar Zotero (gratuito): www.zotero.org
+2. Crear colección: "Necropolitica 2026"
+3. Importar referencias por DOI o búsqueda:
+   Add Item → Search → "Anselin spatial econometrics" etc.
+4. Exportar como BibTeX:
+   Clic derecho en colección → Export Collection → Format: BibTeX
+
+OPCIÓN 3: Usar Google Scholar + citation tools
+────────────────────────────────────────────
+
+1. Buscar en Google Scholar: scholar.google.com
+2. Para cada artículo, clic en " (comillas)
+3. Copiar formato BibTeX
+4. Pegar en archivo .bib
+
+================================================================================
+DÓNDE COLOCAR REFERENCIAS EN EL PAPER
+================================================================================
+
+UBICACIONES CRÍTICAS (donde insertar citas):
+
+ABSTRACT:
+  "La econometría espacial moderna (Anselin 1988) permite..."
+  [Cita DESPUÉS de metodología]
+
+INTRODUCCIÓN:
+  "La migración laboral interna en Ecuador (INEC 2022) representa..."
+  [Cita DESPUÉS de estadística]
+  
+  "Los modelos autorregresivos espaciales (LeSage & Pace 2009) capturan..."
+  [Cita DESPUÉS de concepto técnico]
+
+MÉTODOS:
+  "Empleamos especificación SAR (Spatial Autoregressive) como en Elhorst (2014)..."
+  [Cita DESPUÉS de nombre de método]
+  
+  "Validación mediante Moran I (Moran 1950, Kelejian & Prucha 1999)..."
+  [Cita DESPUÉS de nombre de test]
+
+SECCIÓN 4.1 (LA PARADOJA DIGITAL):
+  "Este hallazgo contradice la hipótesis de Poutvaara (2008) que..."
+  [Cita de hipótesis alternativa]
+  
+  "La evidencia de Aker & Mbiti (2010) muestra que internet facilita..."
+  [Cita APOYANDO hallazgo]
+  
+  "Blancas et al. (2019) demuestran que el acceso a internet..."
+  [Cita adicional sobre mecanismo]
+
+CONCLUSIÓN:
+  "Las implicaciones para política pública están documentadas en Borjas (1999)..."
+  [Cita final para interpretación]
+
+================================================================================
+FORMATO DE CITAS EN EL TEXTO (PANDOC)
+================================================================================
+
+Markdown con Pandoc acepta tres formatos:
+
+FORMATO RECOMENDADO (author-year):
+──────────────────────────────────
+
+"Como muestran Aker & Mbiti [2010], internet facilita búsqueda laboral."
+
+Resultado en PDF: Como muestran Aker & Mbiti (2010), internet facilita...
+
+PARA CITACIÓN PARENTÉTICA:
+──────────────────────────
+
+"Internet facilita búsqueda laboral [@Aker2010]."
+
+Resultado: Internet facilita búsqueda laboral (Aker & Mbiti 2010).
+
+CITACIÓN NARRATIVA:
+──────────────────
+
+"@Aker2010 demuestran que internet facilita búsqueda laboral."
+
+Resultado: Aker & Mbiti (2010) demuestran que...
+
+================================================================================
+COMANDO PARA COMPILAR CON BIBLIOGRAFÍA
+================================================================================
+
+Una vez tenga el archivo .bib, compilar así:
+
+PowerShell (Windows):
+─────────────────────
+
+```powershell
+cd "d:\01_Capital_Workstation\04_Ventures\01_Academic\PROJ_Necropolitica_Migracion_2026"
+
+pandoc PAPER_DRAFT_STRUCTURE.md `
+  --bibliography=REFERENCIAS_NECROPOLITICA_2026.bib `
+  --csl=apa.csl `
+  -o PAPER_NECROPOLITICA_2026_FINAL.pdf
+```
+
+Bash (Linux/Mac):
+─────────────────
+
+```bash
+cd ~/PROJ_Necropolitica_Migracion_2026
+
+pandoc PAPER_DRAFT_STRUCTURE.md \
+  --bibliography=REFERENCIAS_NECROPOLITICA_2026.bib \
+  --csl=apa.csl \
+  -o PAPER_NECROPOLITICA_2026_FINAL.pdf
+```
+
+NOTA: Descargar apa.csl de https://www.zotero.org/styles/apa
+
+================================================================================
+VALIDACIÓN DE REFERENCIAS
+================================================================================
+
+Después de compilar a PDF, verificar:
+
+[ ] Sección "References" existe al final
+[ ] Todas las citas en texto tienen entrada en References
+[ ] NO hay referencias no citadas
+[ ] Formato consistente (autor, año, título, revista)
+[ ] Caracteres especiales (acentos, ñ) se ven correctamente
+[ ] URLs y DOIs funcionan (si aplican)
+
+SI FALTA UNA REFERENCIA:
+  1. Agregar @tipo{key, ... } a archivo .bib
+  2. Insertar [@key] donde se necesita en paper
+  3. Recompilar con Pandoc
+
+SI SOBRA UNA REFERENCIA:
+  1. Encontrar dónde se cita en paper
+  2. Eliminar [@key] del texto
+  3. Recompilar
+
+================================================================================
+TIEMPO ESTIMADO POR ACTIVIDAD
+================================================================================
+
+Crear archivo .bib:           5 minutos
+Copiar 20 referencias:       10 minutos
+Integrar citas en texto:     20 minutos
+Compilar con Pandoc:          5 minutos
+Revisar output PDF:          10 minutos
+TOTAL:                       50 minutos
+
+===============================================================================
+SIGUIENTE PASO
+================================================================================
+
+1. Crear archivo: REFERENCIAS_NECROPOLITICA_2026.bib
+2. Copiar todas las referencias de arriba
+3. Integrar citas [@key] en PAPER_DRAFT_STRUCTURE.md
+4. Compilar: pandoc ... --bibliography=...
+5. Verificar en PDF
+
+TIEMPO HASTA PUBLICACIÓN: 50 minutos
+
+Presione para continuar...

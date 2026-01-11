@@ -1,0 +1,49 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Modelo de Migración: OLS con Lag Espacial}
+\label{tab:ols_lag_model}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Variable} & \textbf{Coef.} & \textbf{Std. Err.} & \textbf{t-stat} & \textbf{p-value} \\
+\hline
+Constante & 0.1016 & 0.0413 & 2.4569 & 0.0168 \\
+$\rho$ (Lag Espacial) & 0.6517$*** & 0.0906 & 7.1923 & 0.0000 \\
+Educación (Años) & -0.0113$*** & 0.0036 & -3.1454 & 0.0025 \\
+Violencia ($\times 1000$) & 0.0016 & 0.0016 & 1.0181 & 0.3126 \\
+Déficit Vivienda & -0.0179 & 0.0392 & -0.4568 & 0.6494 \\
+
+\hline
+\end{tabular}
+\begin{tablenotes}
+\small
+\item \textit{Nota:} $N = 67; R^2 = 0.6344; R^2 Ajustado = 0.6108; $*** p<0.01, ** p<0.05, * p<0.10$
+
+\item \textit{VD:} Tasa de Migración Hogares (2022)
+\item \textit{W:} Matriz de contigüidad Reina (Queen), estandarizada por filas
+\item \textit{AIC:} -314.13
+
+\end{tablenotes}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Efectos Espaciales: Descomposición Directa/Indirecta}
+\label{tab:spatial_impacts}
+\begin{tabular}{lccc}
+\hline
+\textbf{Variable} & \textbf{Efecto Directo} & \textbf{Efecto Indirecto} & \textbf{Efecto Total} \\
+\hline
+Educación (Años) & -0.0113 & -0.0211 & -0.0323 \\
+
+\hline
+\end{tabular}
+\begin{tablenotes}
+\small
+\item \textit{Nota:} Los efectos se descomponen usando la aproximación $(1-\rho)^{-1}$ donde $\rho = 0.6517$
+
+\item El efecto indirecto representa el spillover: impacto de educación en cantones vecinos sobre migración local
+\item Ratio Indirecto/Directo = 187.13%
+
+\end{tablenotes}
+\end{table}

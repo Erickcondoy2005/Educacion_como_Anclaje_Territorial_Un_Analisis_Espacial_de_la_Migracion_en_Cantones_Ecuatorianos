@@ -1,0 +1,118 @@
+# ============================================================
+# STRICT DATA EXCLUSION (CI/CD Compliance)
+# ============================================================
+
+# Raw data - NEVER push
+01_Data/01_Raw/
+01_Data/02_Processed/
+01_Data/03_Output/
+
+# All parquet files (processed data)
+**/*.parquet
+
+# All spatial data formats (CRITICAL)
+**/*.gpkg
+**/*.shp
+**/*.shx
+**/*.sbn
+**/*.sbx
+**/*.prj
+**/*.dbf
+
+# Stata outputs
+**/*.dta
+
+# Excel outputs
+**/*.xlsx
+**/*.xls
+
+# Archive files
+**/*.zip
+
+# PDFs (large, regenerable)
+**/*.pdf
+
+# Datos Prohibidos
+01_Data/
+*.parquet
+*.gpkg
+*.sav
+*.dta
+*.shp
+*.shx
+*.dbf
+
+# Temporales y Sistema
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# Archivos de la raíz que no queremos
+REPORTE_*.txt
+STATUS_*.txt
+INSTRUCCIONES_*.txt
+# ============================================================
+# PYTHON & ENVIRONMENT
+# ============================================================
+
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+.pytest_cache/
+
+# ============================================================
+# EDITOR & OS
+# ============================================================
+
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+*.sublime-workspace
+
+# ============================================================
+# LOGS (Local, non-git)
+# ============================================================
+
+*.log
+logs/
+.logs/
+
+# ============================================================
+# TEMPORARY FILES
+# ============================================================
+
+*.tmp
+*.temp
+*_backup
+.cache/
+*.bak
+
+# ============================================================
+# ALLOWED EXCEPTIONS (Override above with ! prefix)
+# ============================================================
+
+# KEEP: Requirements and configuration
+!requirements.txt
+!setup.py
+!setup.cfg
+!.github/
+
+# KEEP: Documentation and scripts
+!02_Scripts/
+!03_Output/Figures/
+!03_Output/Tables/
+!04_Outputs/
+!05_Docs/
+!README.md
+!.gitignore

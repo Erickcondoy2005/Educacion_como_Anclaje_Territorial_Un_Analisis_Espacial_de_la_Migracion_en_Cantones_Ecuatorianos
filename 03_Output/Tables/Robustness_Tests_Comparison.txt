@@ -1,0 +1,74 @@
+PRUEBAS DE ROBUSTEZ: HIPÓTESIS ALTERNATIVAS
+================================================================================
+
+          Métrica Modelo A (Interacción) Modelo B (Inversa)
+               R²               0.060783           0.329282
+      R² Ajustado               0.016058           0.297343
+              AIC                 268.91            -275.48
+              BIC                 277.73            -266.66
+Log-Verosimilitud                -130.46             141.74
+            N Obs                     67                 67
+           F-stat                 1.3591            10.3097
+        F p-value             2.6345e-01         1.3018e-05
+
+================================================================================
+MODELO A (INTERACCIÓN)
+================================================================================
+                             OLS Regression Results                             
+================================================================================
+Dep. Variable:     TASA_VIOLENCIA_x1000   R-squared:                       0.061
+Model:                              OLS   Adj. R-squared:                  0.016
+Method:                   Least Squares   F-statistic:                     1.359
+Date:                  Sat, 10 Jan 2026   Prob (F-statistic):              0.263
+Time:                          20:13:51   Log-Likelihood:                -130.46
+No. Observations:                    67   AIC:                             268.9
+Df Residuals:                        63   BIC:                             277.7
+Df Model:                             3                                         
+Covariance Type:              nonrobust                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                  4.7950      1.619      2.961      0.004       1.559       8.031
+TASA_MIGRACION_HOGARES     4.8772     53.457      0.091      0.928    -101.948     111.702
+DEFICIT_VIVIENDA_RATE      2.1278      3.931      0.541      0.590      -5.729       9.984
+INTERACCION               11.3743    121.605      0.094      0.926    -231.635     254.383
+==============================================================================
+Omnibus:                        9.182   Durbin-Watson:                   2.007
+Prob(Omnibus):                  0.010   Jarque-Bera (JB):                8.754
+Skew:                           0.829   Prob(JB):                       0.0126
+Kurtosis:                       3.620   Cond. No.                         672.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+================================================================================
+MODELO B (CAUSALIDAD INVERSA)
+================================================================================
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     TASA_MIGRACION_HOGARES   R-squared:                       0.329
+Model:                                OLS   Adj. R-squared:                  0.297
+Method:                     Least Squares   F-statistic:                     10.31
+Date:                    Sat, 10 Jan 2026   Prob (F-statistic):           1.30e-05
+Time:                            20:13:51   Log-Likelihood:                 141.74
+No. Observations:                      67   AIC:                            -275.5
+Df Residuals:                          63   BIC:                            -266.7
+Df Model:                               3                                         
+Covariance Type:                nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                 0.1947      0.053      3.690      0.000       0.089       0.300
+TASA_VIOLENCIA_x1000      0.0018      0.002      0.852      0.397      -0.002       0.006
+DEFICIT_VIVIENDA_RATE     0.0058      0.053      0.111      0.912      -0.099       0.111
+ANIOS_ESCOLARIDAD        -0.0210      0.004     -4.716      0.000      -0.030      -0.012
+==============================================================================
+Omnibus:                        6.364   Durbin-Watson:                   1.379
+Prob(Omnibus):                  0.041   Jarque-Bera (JB):                6.537
+Skew:                           0.752   Prob(JB):                       0.0381
+Kurtosis:                       2.714   Cond. No.                         192.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
